@@ -350,9 +350,9 @@ Sabino:
       ha-color-surface-default: var(--surface-card)
       ha-color-surface-low: var(--surface-sunken)
       ha-color-surface-lower: var(--sand-300)
-      ha-color-surface-default-inverted: "#291937"
-      ha-color-surface-low-inverted: "#1D1028"
-      ha-color-surface-lower-inverted: "#180C22"
+      ha-color-surface-default-inverted: "#2E182E"
+      ha-color-surface-low-inverted: "#211021"
+      ha-color-surface-lower-inverted: "#1C0C1C"
       ha-color-on-surface-default: var(--text-strong)
       ha-color-form-background: var(--surface-sunken)
       ha-color-form-background-hover: var(--sand-300)
@@ -745,9 +745,9 @@ Sabino:
 
     dark:
       # Same token/alias/mapping names as light; only the values below differ.
-      # Sabino Night palette (canyon purple surfaces, sand text, cactus bloom brand),
-      # with shadows tinted purple-black #0A0410.
-      pear-50: "#1A0F20"
+      # Sabino Night palette (canyon plum surfaces, sand text, cactus bloom brand),
+      # with shadows tinted plum-black #0C040C.
+      pear-50: "#1D0F1A"
       pear-100: "#472335"
       pear-200: "#5D2E44"
       pear-300: "#CF6E95"
@@ -784,34 +784,34 @@ Sabino:
       bloom-300: "#DCB4BC"
       bloom-500: "#DCB4BC"
       bloom-700: "#C08F9B"
-      sand-50: "#291937"
-      sand-100: "#1D1028"
-      sand-200: "#342244"
-      sand-300: "#423053"
-      sand-400: "#756385"
-      sand-500: "#887995"
-      sand-600: "#AEA2B9"
-      ink-700: "#AEA2B9"
+      sand-50: "#2E182E"
+      sand-100: "#211021"
+      sand-200: "#3A2139"
+      sand-300: "#492F48"
+      sand-400: "#7C627A"
+      sand-500: "#8E788C"
+      sand-600: "#B3A1B1"
+      ink-700: "#B3A1B1"
       ink-800: "#D5C9D4"
       ink-900: "#F1EADB"
       grad-sunset: "linear-gradient(120deg, #E8C17A 0%, #F08EB4 100%)"
       grad-warmth: "linear-gradient(120deg, #F2D9A6 0%, #E88064 100%)"
       grad-cool: "linear-gradient(120deg, #98B9EB 0%, #71C9C8 100%)"
       grad-meadow: "linear-gradient(120deg, #BFE3C8 0%, #8EC39F 100%)"
-      grad-dawn: "linear-gradient(140deg, #1D1028 0%, #342244 60%, #472335 100%)"
+      grad-dawn: "linear-gradient(140deg, #211021 0%, #3A2139 60%, #472335 100%)"
       radius-xs: "6px"
       radius-sm: "10px"
       radius-md: "16px"
       radius-lg: "22px"
       radius-xl: "30px"
       radius-pill: "999px"
-      shadow-sm: "0 1px 2px rgba(10, 4, 16, 0.36)"
-      shadow-md: "0 4px 14px rgba(10, 4, 16, 0.42)"
-      shadow-lg: "0 14px 34px rgba(10, 4, 16, 0.52)"
+      shadow-sm: "0 1px 2px rgba(12, 4, 12, 0.36)"
+      shadow-md: "0 4px 14px rgba(12, 4, 12, 0.42)"
+      shadow-lg: "0 14px 34px rgba(12, 4, 12, 0.52)"
       shadow-glow: "0 6px 22px rgba(232, 193, 122, 0.30)"
-      shadow-inset: "inset 0 1px 3px rgba(10, 4, 16, 0.30)"
+      shadow-inset: "inset 0 1px 3px rgba(12, 4, 12, 0.30)"
       blur-panel: "blur(16px)"
-      scrim: "rgba(14, 6, 20, 0.60)"
+      scrim: "rgba(16, 6, 15, 0.60)"
       ease-out: cubic-bezier(0.22, 0.61, 0.36, 1)
       ease-soft: cubic-bezier(0.4, 0.0, 0.2, 1)
       dur-fast: "140ms"
@@ -836,8 +836,8 @@ Sabino:
       brand-press: var(--pear-700)
       accent: var(--sage-400)
       accent-hover: var(--sage-500)
-      border-soft: "#423053"
-      border-strong: "#594769"
+      border-soft: "#492F48"
+      border-strong: "#5F465E"
       ring: "rgba(240, 142, 180, 0.40)"
       ok: var(--sage-500)
       warn: "#E5BE77"
@@ -854,7 +854,7 @@ Sabino:
       gold-500: "#D4A24C"
       gold-600: "#B58235"
       gold-700: "#8F6320"
-      on-glow-ink: "#1A0F20"
+      on-glow-ink: "#1D0F1A"
       ok-ink: var(--ok)
       tint-pear: var(--pear-100)
       tint-clay: var(--tint-pear)
@@ -925,7 +925,7 @@ Sabino:
       # Every color variable HA frontend 20260930.4 (HA 2026.10) defines, plus component-level
       # color hooks and Bubble Card climate/sub-button hooks. see color-audit.md
       # and ha-defaults-not-overridden.md.
-      ha-color-black: "#180C22"
+      ha-color-black: "#1C0C1C"
       ha-color-white: "#F1EADB"
       ha-color-primary-05: "#3A1D33"
       ha-color-primary-10: "#472335"
@@ -938,14 +938,14 @@ Sabino:
       ha-color-primary-80: "#FABDD2"
       ha-color-primary-90: "#FBD3E1"
       ha-color-primary-95: "#FDE6EE"
-      ha-color-neutral-05: "#180C22"
-      ha-color-neutral-10: "#342244"
-      ha-color-neutral-20: "#423053"
-      ha-color-neutral-30: "#594769"
-      ha-color-neutral-40: "#756385"
-      ha-color-neutral-50: "#887995"
-      ha-color-neutral-60: "#AEA2B9"
-      ha-color-neutral-70: "#BFB4C8"
+      ha-color-neutral-05: "#1C0C1C"
+      ha-color-neutral-10: "#3A2139"
+      ha-color-neutral-20: "#492F48"
+      ha-color-neutral-30: "#5F465E"
+      ha-color-neutral-40: "#7C627A"
+      ha-color-neutral-50: "#8E788C"
+      ha-color-neutral-60: "#B3A1B1"
+      ha-color-neutral-70: "#C3B3C1"
       ha-color-neutral-80: "#D5C9D4"
       ha-color-neutral-90: "#E4DCE3"
       ha-color-neutral-95: "#F1EADB"
@@ -1083,7 +1083,7 @@ Sabino:
       ha-color-form-background: var(--sand-200)
       ha-color-form-background-hover: var(--sand-300)
       ha-color-form-background-disabled: var(--surface-app)
-      ha-color-shadow-scrollable-fade: "rgba(10, 4, 16, 0.36)"
+      ha-color-shadow-scrollable-fade: "rgba(12, 4, 12, 0.36)"
       ha-color-border-normal: var(--ha-color-border-primary-normal)
       wa-color-brand-fill-loud: var(--ha-color-fill-primary-loud-resting)
       wa-color-brand-fill-normal: var(--ha-color-fill-primary-normal-resting)
@@ -1136,7 +1136,7 @@ Sabino:
       wa-color-surface-raised: var(--card-background-color)
       wa-color-surface-border: var(--ha-color-border-neutral-quiet)
       wa-focus-ring-color: var(--ha-color-focus)
-      wa-shadow-l: "4px 8px 12px 0 rgba(10, 4, 16, 0.6)"
+      wa-shadow-l: "4px 8px 12px 0 rgba(12, 4, 12, 0.6)"
       wa-form-control-background-color: var(--wa-color-surface-raised)
       wa-form-control-border-color: var(--ha-color-border-neutral-quiet)
       wa-form-control-value-color: var(--primary-text-color)
@@ -1147,15 +1147,15 @@ Sabino:
       light-primary-color: var(--pear-700)
       outline-color: var(--border-soft)
       outline-hover-color: var(--border-strong)
-      shadow-color: "rgba(10, 4, 16, 0.52)"
+      shadow-color: "rgba(12, 4, 12, 0.52)"
       scrollbar-thumb-color: var(--sand-400)
       clear-background-color: var(--primary-background-color)
       rgb-primary-color: "240, 142, 180"
       rgb-accent-color: "240, 142, 180"
       rgb-primary-text-color: "241, 234, 219"
-      rgb-secondary-text-color: "174, 162, 185"
-      rgb-text-primary-color: "24, 12, 34"
-      rgb-card-background-color: "41, 25, 55"
+      rgb-secondary-text-color: "179, 161, 177"
+      rgb-text-primary-color: "28, 12, 28"
+      rgb-card-background-color: "46, 24, 46"
       rgb-warning-color: "237, 163, 108"
       rgb-error-color: "232, 128, 100"
       rgb-success-color: "142, 195, 159"
@@ -1222,10 +1222,10 @@ Sabino:
       deep-orange-color: "#D77257"
       brown-color: "#C08F3D"
       light-grey-color: "#CFD2CC"
-      grey-color: "#AEA2B9"
-      dark-grey-color: "#887995"
-      blue-grey-color: "#AEA2B9"
-      black-color: "#180C22"
+      grey-color: "#B3A1B1"
+      dark-grey-color: "#8E788C"
+      blue-grey-color: "#B3A1B1"
+      black-color: "#1C0C1C"
       white-color: "#F1EADB"
       color-1: "#98B9EB"
       color-2: "#E5BE77"
@@ -1428,21 +1428,21 @@ Sabino:
       codemirror-string: "#84C9C8"
       codemirror-string-2: "#E88064"
       codemirror-string2: "#E88064"
-      codemirror-comment: "#AEA2B9"
+      codemirror-comment: "#B3A1B1"
       codemirror-tag: "#BFE3C8"
-      codemirror-meta: "#AEA2B9"
+      codemirror-meta: "#B3A1B1"
       codemirror-attribute: "#F2D9A6"
       codemirror-property: "#F2D9A6"
       codemirror-qualifier: "#E88064"
       codemirror-type: "#B5E3E2"
       weather-icon-sun-color: "#F2D9A6"
       weather-icon-moon-color: "#F2D9A6"
-      weather-icon-cloud-back-color: "#AEA2B9"
+      weather-icon-cloud-back-color: "#B3A1B1"
       weather-icon-cloud-front-color: "#D5C9D4"
       weather-icon-rain-color: "#98B9EB"
       weather-icon-snow-color: "#F1EADB"
       weather-icon-snow-stroke-color: "#C6D8F6"
-      ha-picture-card-background-color: "rgba(14, 6, 20, 0.45)"
+      ha-picture-card-background-color: "rgba(16, 6, 15, 0.45)"
       ha-picture-card-text-color: "#FBF6EC"
       ha-picture-icon-button-color: "#CFD2CC"
       ha-picture-icon-button-on-color: "#F2D9A6"

@@ -27,7 +27,7 @@ as described in the [README](README.md#sabino-serif).
 
 | | 1.x | 2.0 |
 |---|---|---|
-| **Night background** | Dark green | Deep canyon purple |
+| **Night background** | Dark green | Deep canyon plum |
 | **Buttons, sliders, links** | Clay by day, gold by night | Prickly pear by day, cactus bloom pink by night |
 | **Errors and heating** | Terracotta | Terracotta, now kept for these alone |
 | **Warnings at night** | Orange | Gold |
@@ -44,7 +44,7 @@ Sabino Day keeps its cream paper, dark ink and green. Lights that are on still g
   color, so a slider and a fault could look alike. Now terracotta is kept for problems
   and heat.
 - **Green got lost at night.** "Locked", "closed" and "OK" were muted green on a dark
-  green background. On purple, green, gold and red all stand out.
+  green background. On plum, green, gold and red all stand out.
 - **It was hard to read in places.** Some accent text at night fell short of the usual
   contrast guideline (4.5:1). The theme's main text, status and button colors now meet it
   in both modes.
