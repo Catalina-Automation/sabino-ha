@@ -2,7 +2,7 @@
 
 # Sabino for Home Assistant
 
-**A quiet Sonoran theme for Home Assistant**, by [Catalina Automation](https://usecatalina.ai).
+**A Sonoran theme for Home Assistant**, by [Catalina Automation](https://usecatalina.ai).
 Sabino Day in canyon sand, Sabino Night in canyon purple, switching with your device.
 
 [![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5?style=flat-square)](https://hacs.xyz/)
