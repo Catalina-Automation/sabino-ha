@@ -136,8 +136,8 @@ Sabino:
       tint-info: "#C0CFDD"
       tint-neutral: var(--sand-200)
       knob: var(--sand-50)
-      logo-body: var(--sage-500)
-      logo-sun: var(--pear-500)
+      logo-body: var(--pear-500)
+      logo-sun: "#C98A1E"
 
       # ---- HA core variable mapping ----
       primary-color: var(--brand)
@@ -864,8 +864,8 @@ Sabino:
       tint-info: "#203149"
       tint-neutral: var(--sand-200)
       knob: var(--ink-900)
-      logo-body: "#FBF6EC"
-      logo-sun: var(--pear-500)
+      logo-body: var(--pear-500)
+      logo-sun: "#E5BE77"
 
       primary-color: var(--brand)
       accent-color: var(--brand)
