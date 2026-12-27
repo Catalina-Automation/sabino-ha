@@ -1,0 +1,70 @@
+# Changelog
+
+## 2.0.0
+
+**Your dashboards will look different after this update.** Sabino has new colors and new
+fonts. Nothing about your setup changes: the theme is still called Sabino, it still
+follows Light, Dark and Auto, and your cards and layouts are untouched.
+
+### Do this after updating
+
+HACS updates the colors but not the fonts. If you added `sabino-fonts.js`:
+
+1. Replace `/config/www/sabino-fonts.js` with the
+   [new one](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-fonts.js).
+2. In **Settings › Dashboards › ⋮ › Resources**, change the end of its URL to `?v=2.0.0`.
+3. Reload the page. On the phone app, pull to refresh once.
+
+Skip this and everything still works: text stays in Hanken Grotesk, the font you have now,
+and headings use it too.
+
+### What changed
+
+| | 1.x | 2.0 |
+|---|---|---|
+| **Night background** | Dark green | Deep canyon purple |
+| **Buttons, sliders, links** | Clay by day, gold by night | Prickly pear by day, cactus bloom pink by night |
+| **Errors and heating** | Terracotta | Terracotta, now kept for these alone |
+| **Warnings at night** | Orange | Gold |
+| **Water, fans, batteries** | Dusty green-blue | Turquoise |
+| **Headings** | Newsreader, a serif | Funnel Display, a sans |
+| **Interface text** | Hanken Grotesk | Geist |
+
+Sabino Day keeps its cream paper, dark ink and green. Lights that are on still glow gold.
+
+### Why
+
+- **Buttons looked like errors.** The day accent and the error red were nearly the same
+  color, so a slider and a fault could look alike. Now terracotta is kept for problems
+  and heat.
+- **Green got lost at night.** "Locked", "closed" and "OK" were muted green on a dark
+  green background. On purple, green, gold and red all stand out.
+- **It was hard to read in places.** Some accent text at night fell short of the usual
+  contrast guideline (4.5:1). The theme's main text, status and button colors now meet it
+  in both modes.
+- **Numbers and labels are clearer on a wall tablet** in fonts drawn for screens. The new
+  fonts file is also smaller.
+- **It looks more like the Sonoran Desert:** prickly pear, turquoise and a canyon at dusk.
+
+### If you use Sabino's colors in your own cards
+
+- `--brand`, `--ok`, `--warn`, `--alert` and the other names all still work.
+- `--clay-50` to `--clay-700`, `--text-on-clay` and `--tint-clay` still work, but are now
+  prickly pear or cactus bloom. The new names are `--pear-50` to `--pear-700`,
+  `--text-on-brand` and `--tint-pear`.
+- **If you used a clay color to mean a problem or heat, switch it to `--alert`.**
+- Colors you typed in as hex codes won't change. Look for old greens such as `#1F3328` in
+  cards made for Night.
+
+### Prefer the old look?
+
+In HACS, open Sabino, choose **⋮ › Redownload**, and pick **v1.1.3**. Keep your current
+`sabino-fonts.js`; it's the one that version uses.
+
+## 1.1.3
+
+Adds more Sonora design tokens to the theme.
+
+## 1.1.2
+
+Fixes HACS installing the fonts file instead of the theme.

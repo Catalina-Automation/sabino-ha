@@ -3,7 +3,7 @@
 # Sabino for Home Assistant
 
 **A quiet Sonoran theme for Home Assistant**, by [Catalina Automation](https://usecatalina.ai).
-Sabino Day in canyon sand, Sabino Night in canyon green, switching with your device.
+Sabino Day in canyon sand, Sabino Night in canyon purple, switching with your device.
 
 [![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5?style=flat-square)](https://hacs.xyz/)
 [![Release](https://img.shields.io/github/v/release/Catalina-Automation/sabino-ha?style=flat-square&label=release)](https://github.com/Catalina-Automation/sabino-ha/releases)
@@ -21,8 +21,8 @@ Sabino Day in canyon sand, Sabino Night in canyon green, switching with your dev
 
 Home Assistant's default colors are bright and generic: stock red, green, and yellow
 for every state, on every card. Sabino replaces all of them with one restrained
-palette. Green means it worked, clay means it stopped, gold means look at this.
-Nothing else gets to be loud.
+palette. Green means it worked, terracotta means it stopped, gold means look at this.
+Everything you can press is prickly pear by day and cactus bloom by night.
 
 ## Features
 
@@ -31,18 +31,30 @@ Nothing else gets to be loud.
 | **Day and Night** | One theme with light and dark modes. Set Home Assistant to Auto and it follows your device. |
 | **Every color** | Overrides every color variable Home Assistant's frontend defines, as of 2026.10, so no stock color shows through. |
 | **State colors** | Gauges, tiles, badges, alerts, and climate modes draw from the palette instead of Home Assistant's defaults. |
-| **Typography** | Newsreader for headings and big numbers, Hanken Grotesk for interface text, JetBrains Mono for times and code. |
+| **Typography** | Funnel Display for headings, Geist for interface text, JetBrains Mono for times and code. |
 | **Bubble Card** | Radii, surfaces, shadows, accent, and climate colors cascade to every Bubble Card with no extra setup. |
-| **Design tokens** | The raw palette (`--clay-400`, `--sage-500`, `--sand-200`, …) and aliases such as `--brand` are CSS variables your own cards can use. |
+| **Design tokens** | The raw palette (`--pear-500`, `--sage-500`, `--sand-200`, …) and aliases such as `--brand` are CSS variables your own cards can use. |
 
 ## Screenshots
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/day.webp" alt="Sabino Day"><br><sub><b>Sabino Day</b> · canyon sand surfaces, clay and gold accents</sub></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/night.webp" alt="Sabino Night"><br><sub><b>Sabino Night</b> · canyon green surfaces, sand text</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/day.webp" alt="Sabino Day"><br><sub><b>Sabino Day</b> · canyon sand surfaces, prickly pear accent</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/night.webp" alt="Sabino Night"><br><sub><b>Sabino Night</b> · canyon purple surfaces, cactus bloom accent</sub></td>
   </tr>
 </table>
+
+## Updating from 1.x
+
+2.0 changes the colors and the fonts, and HACS only updates the colors. After updating:
+
+1. Replace `/config/www/sabino-fonts.js` with the
+   [new one](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-fonts.js).
+2. In **Settings › Dashboards › ⋮ › Resources**, change the end of its URL to `?v=2.0.0`.
+3. Reload the page.
+
+Until you do, text stays in Hanken Grotesk, the 1.x interface font. What changed and
+why, and how to stay on the old look, is in the [changelog](CHANGELOG.md).
 
 ## Install
 
@@ -93,7 +105,7 @@ default font.
 1. Download [`sabino-fonts.js`](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-fonts.js)
    and put it in your config's `www/` folder, so it's at `/config/www/sabino-fonts.js`.
 2. **Settings › Dashboards › ⋮ › Resources › Add resource.** Enter the URL
-   `/local/sabino-fonts.js?v=1.1.0` and choose **JavaScript module**.
+   `/local/sabino-fonts.js?v=2.0.0` and choose **JavaScript module**.
 3. Reload the page. On the phone app, pull to refresh once.
 
 When a release updates the fonts, replace the file and change `?v=` to the new
@@ -101,8 +113,8 @@ version, so browsers don't keep the old copy.
 
 ## Fonts and cards
 
-- **Fonts** come from `sabino-fonts.js` ([step 4](#4-add-the-fonts)): Newsreader,
-  Hanken Grotesk and JetBrains Mono, embedded so they load offline and show up
+- **Fonts** come from `sabino-fonts.js` ([step 4](#4-add-the-fonts)): Funnel
+  Display, Geist and JetBrains Mono, embedded so they load offline and show up
   reliably when the phone app opens. They're latin subsets under the
   [SIL Open Font License](fonts/licenses/); other alphabets use your system's fonts.
   More in [`fonts/`](fonts/README.md).

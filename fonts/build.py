@@ -11,7 +11,7 @@ import base64
 import pathlib
 
 HERE = pathlib.Path(__file__).parent
-VERSION = "1.1.0"
+VERSION = "2.0.0"
 
 # Same latin range Google Fonts serves; other scripts fall back to system fonts.
 UNICODE_RANGE = (
@@ -21,24 +21,23 @@ UNICODE_RANGE = (
 
 # (file, family, style, weights)
 FACES = [
-    ("hanken-grotesk-latin-400-700.woff2", "Hanken Grotesk", "normal", ["400", "500", "600", "700"]),
+    ("geist-latin-400-700.woff2", "Geist", "normal", ["400", "500", "600", "700"]),
+    ("funnel-display-latin-400-700.woff2", "Funnel Display", "normal", ["400", "500", "600", "700"]),
     ("jetbrains-mono-latin-400-500.woff2", "JetBrains Mono", "normal", ["400", "500"]),
-    ("newsreader-latin-400-600.woff2", "Newsreader", "normal", ["400", "500", "600"]),
-    ("newsreader-italic-latin-400.woff2", "Newsreader", "italic", ["400"]),
 ]
 
 TEMPLATE = r"""/*
  * sabino-fonts v%(ver)s - fonts for the Sabino Home Assistant theme
  * https://github.com/Catalina-Automation/sabino-ha
  *
- * Registers Hanken Grotesk, JetBrains Mono and Newsreader for the whole page
+ * Registers Funnel Display, Geist and JetBrains Mono for the whole page
  * (every card's shadow root included) from embedded files, with no network.
  *
  * The embedded fonts are latin subsets, licensed under the SIL Open Font License 1.1
  * (fonts/licenses/ in the repository):
- *   Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)
+ *   Copyright 2024 The Funnel Project Authors (https://github.com/Dicotype/Funnel)
+ *   Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
  *   Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
- *   Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
  */
 (() => {
   const W = window, D = document, KEY = "__sabinoFonts", ID = "sabino-fonts";

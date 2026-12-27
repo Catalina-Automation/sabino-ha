@@ -3,11 +3,12 @@
 # values of the Sabino palette (Catalina-Automation/sabino-theme).
 # modes.light = Sabino Day, modes.dark = Sabino Night, so HA's Auto
 # mode follows the device light/dark setting.
-# Raw token NAMES are kept (clay/sage/agave/dusk/bloom/sand/ink) so existing
-# dashboard styles (var(--brand), var(--sand-200), ...) keep working.
+# Raw token names (pear/sage/agave/dusk/bloom/sand/ink) are stable, so dashboard
+# styles (var(--brand), var(--sand-200), ...) keep working. clay-* names from 1.x
+# are aliases of pear-*.
 # Sonora additions (gold-*, on-glow-ink, ok-ink, tint-*, knob, logo-*) follow the semantic aliases in each mode.
-# Fonts are Newsreader / Hanken Grotesk / JetBrains Mono. The theme names them but does not load
-# them: add fonts/sabino-fonts.js as a dashboard resource (see README). A theme can only carry CSS
+# Fonts are Funnel Display / Geist / JetBrains Mono. The theme names them but does not load
+# them (Hanken Grotesk is the fallback for anyone still on the 1.x fonts module): add fonts/sabino-fonts.js as a dashboard resource (see README). A theme can only carry CSS
 # inside card-mod's shadow root, where Chromium ignores @font-face and @import.
 Sabino:
   card-mod-theme: Sabino
@@ -15,14 +16,23 @@ Sabino:
     light:
       # ---- Raw tokens (exposed as CSS custom properties so dashboard
       #      `styles:` / card-mod blocks can reference them directly) ----
-      clay-50: "#FBF6EC"
-      clay-100: "#F5E3DC"
-      clay-200: "#EFD6CC"
-      clay-300: "#D88068"
-      clay-400: "#B85A3E"
-      clay-500: "#B0563B"
-      clay-600: "#A44D33"
-      clay-700: "#8F4129"
+      pear-50: "#FFFCF5"
+      pear-100: "#F7DFE6"
+      pear-200: "#F1C7D4"
+      pear-300: "#D06E92"
+      pear-400: "#A52F63"
+      pear-500: "#8E2152"
+      pear-600: "#7E1847"
+      pear-700: "#69113A"
+      # The brand ramp was clay-* before 2.0. The old names still work.
+      clay-50: var(--pear-50)
+      clay-100: var(--pear-100)
+      clay-200: var(--pear-200)
+      clay-300: var(--pear-300)
+      clay-400: var(--pear-400)
+      clay-500: var(--pear-500)
+      clay-600: var(--pear-600)
+      clay-700: var(--pear-700)
       sage-50: "#E6EAE2"
       sage-100: "#DCE3DA"
       sage-200: "#B6C4B8"
@@ -31,10 +41,10 @@ Sabino:
       sage-500: "#2F4A3A"
       sage-600: "#243A2D"
       sage-700: "#22332A"
-      agave-100: "#C3DDD7"
-      agave-300: "#7FAFA6"
-      agave-500: "#2F5A54"
-      agave-700: "#244741"
+      agave-100: "#C4E3E2"
+      agave-300: "#6FB5B6"
+      agave-500: "#02646D"
+      agave-700: "#034B52"
       dusk-100: "#C0CFDD"
       dusk-300: "#93AAC0"
       dusk-500: "#2F4459"
@@ -53,9 +63,9 @@ Sabino:
       ink-700: "#5C645E"
       ink-800: "#3D4540"
       ink-900: "#0F1612"
-      grad-sunset: "linear-gradient(120deg, #D4A24C 0%, #9C6B7A 100%)"
-      grad-warmth: "linear-gradient(120deg, #D4A24C 0%, #B85A3E 100%)"
-      grad-cool: "linear-gradient(120deg, #93AAC0 0%, #2F5A54 100%)"
+      grad-sunset: "linear-gradient(120deg, #D4A24C 0%, #8E2152 100%)"
+      grad-warmth: "linear-gradient(120deg, #D4A24C 0%, #A8492C 100%)"
+      grad-cool: "linear-gradient(120deg, #93AAC0 0%, #02646D 100%)"
       grad-meadow: "linear-gradient(120deg, #B6C4B8 0%, #6B8772 100%)"
       grad-dawn: "linear-gradient(140deg, #FBF6EC 0%, #F6EBD5 60%, #F0DFBF 100%)"
       radius-xs: "6px"
@@ -76,8 +86,8 @@ Sabino:
       dur-fast: "140ms"
       dur-base: "240ms"
       dur-slow: "420ms"
-      font-display: "'Newsreader', Georgia, serif"
-      font-ui: "'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
+      font-display: "'Funnel Display', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
+      font-ui: "'Geist', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
       font-mono: "'JetBrains Mono', ui-monospace, monospace"
 
       # ---- Semantic aliases (design-system names) ----
@@ -89,18 +99,19 @@ Sabino:
       text-body: var(--ink-800)
       text-muted: var(--ink-700)
       text-subtle: var(--sand-600)
-      text-on-clay: var(--clay-50)
+      text-on-brand: var(--pear-50)
+      text-on-clay: var(--text-on-brand)
       text-inverse: var(--sand-50)
-      brand: var(--clay-500)
-      brand-hover: var(--clay-600)
-      brand-press: var(--clay-700)
+      brand: var(--pear-500)
+      brand-hover: var(--pear-600)
+      brand-press: var(--pear-700)
       accent: var(--sage-400)
       accent-hover: var(--sage-500)
       border-soft: "#E4DFD1"
       border-strong: "#D6D0C0"
-      ring: "rgba(184, 90, 62, 0.32)"
+      ring: "rgba(142, 33, 82, 0.32)"
       ok: var(--sage-500)
-      warn: "#8F6320"
+      warn: "#8C601F"
       alert: "#A8492C"
       info: var(--dusk-500)
       on-glow: "#D4A24C"
@@ -116,7 +127,8 @@ Sabino:
       gold-700: "#8F6320"
       on-glow-ink: "#0F1612"
       ok-ink: var(--ok)
-      tint-clay: var(--clay-100)
+      tint-pear: var(--pear-100)
+      tint-clay: var(--tint-pear)
       tint-ok: "#DCE3DA"
       tint-warn: "#F7F0DE"
       tint-alert: "#F5E3DC"
@@ -124,7 +136,7 @@ Sabino:
       tint-neutral: var(--sand-200)
       knob: var(--sand-50)
       logo-body: var(--sage-500)
-      logo-sun: "#B85A3E"
+      logo-sun: var(--pear-500)
 
       # ---- HA core variable mapping ----
       primary-color: var(--brand)
@@ -135,7 +147,7 @@ Sabino:
       divider-color: var(--border-soft)
       primary-text-color: var(--text-strong)
       secondary-text-color: var(--text-muted)
-      text-primary-color: var(--text-on-clay)
+      text-primary-color: var(--text-on-brand)
       disabled-text-color: var(--sand-500)
       state-icon-color: var(--text-muted)
       state-icon-active-color: var(--brand)
@@ -187,17 +199,17 @@ Sabino:
       # and ha-defaults-not-overridden.md.
       ha-color-black: "#0F1612"
       ha-color-white: "#FBF6EC"
-      ha-color-primary-05: "#33241F"
-      ha-color-primary-10: "#422E27"
-      ha-color-primary-20: "#8F4129"
-      ha-color-primary-30: "#A44D33"
-      ha-color-primary-40: "#B0563B"
-      ha-color-primary-50: "#B85A3E"
-      ha-color-primary-60: "#C76B4D"
-      ha-color-primary-70: "#D88068"
-      ha-color-primary-80: "#ECB6A2"
-      ha-color-primary-90: "#EFD6CC"
-      ha-color-primary-95: "#F5E3DC"
+      ha-color-primary-05: "#2A0A18"
+      ha-color-primary-10: "#45102A"
+      ha-color-primary-20: "#69113A"
+      ha-color-primary-30: "#7E1847"
+      ha-color-primary-40: "#8E2152"
+      ha-color-primary-50: "#A52F63"
+      ha-color-primary-60: "#BC4F7A"
+      ha-color-primary-70: "#D06E92"
+      ha-color-primary-80: "#E6A6BC"
+      ha-color-primary-90: "#F1C7D4"
+      ha-color-primary-95: "#F7DFE6"
       ha-color-neutral-05: "#0F1612"
       ha-color-neutral-10: "#28302B"
       ha-color-neutral-20: "#3D4540"
@@ -246,7 +258,7 @@ Sabino:
       ha-color-text-primary: var(--text-strong)
       ha-color-text-secondary: var(--text-muted)
       ha-color-text-disabled: var(--disabled-text-color)
-      ha-color-text-link: var(--clay-600)
+      ha-color-text-link: var(--brand)
       ha-color-text-primary-inverted: var(--text-inverse)
       ha-color-text-secondary-inverted: var(--sand-300)
       ha-color-border-primary-quiet: var(--ha-color-primary-90)
@@ -315,9 +327,9 @@ Sabino:
       ha-color-fill-success-loud-resting: var(--ha-color-green-30)
       ha-color-fill-success-loud-hover: var(--ha-color-green-20)
       ha-color-fill-success-loud-active: var(--ha-color-green-30)
-      ha-color-on-primary-quiet: var(--clay-700)
-      ha-color-on-primary-normal: var(--clay-700)
-      ha-color-on-primary-loud: var(--text-on-clay)
+      ha-color-on-primary-quiet: var(--pear-700)
+      ha-color-on-primary-normal: var(--pear-700)
+      ha-color-on-primary-loud: var(--text-on-brand)
       ha-color-on-neutral-quiet: var(--text-muted)
       ha-color-on-neutral-normal: var(--text-body)
       ha-color-on-neutral-loud: var(--text-inverse)
@@ -326,19 +338,19 @@ Sabino:
       ha-color-on-disabled-loud: var(--ha-color-neutral-95)
       ha-color-on-danger-quiet: var(--ha-color-red-20)
       ha-color-on-danger-normal: var(--ha-color-red-20)
-      ha-color-on-danger-loud: var(--text-on-clay)
+      ha-color-on-danger-loud: var(--text-on-brand)
       ha-color-on-warning-quiet: var(--ha-color-orange-10)
       ha-color-on-warning-normal: var(--ha-color-orange-10)
-      ha-color-on-warning-loud: var(--text-on-clay)
+      ha-color-on-warning-loud: var(--text-on-brand)
       ha-color-on-success-quiet: var(--ha-color-green-30)
       ha-color-on-success-normal: var(--ha-color-green-30)
       ha-color-on-success-loud: var(--sand-100)
       ha-color-surface-default: var(--surface-card)
       ha-color-surface-low: var(--surface-sunken)
       ha-color-surface-lower: var(--sand-300)
-      ha-color-surface-default-inverted: "#1F3328"
-      ha-color-surface-low-inverted: "#182620"
-      ha-color-surface-lower-inverted: "#14201A"
+      ha-color-surface-default-inverted: "#291937"
+      ha-color-surface-low-inverted: "#1D1028"
+      ha-color-surface-lower-inverted: "#180C22"
       ha-color-on-surface-default: var(--text-strong)
       ha-color-form-background: var(--surface-sunken)
       ha-color-form-background-hover: var(--sand-300)
@@ -402,21 +414,21 @@ Sabino:
       wa-form-control-value-color: var(--primary-text-color)
       wa-form-control-placeholder-color: var(--ha-color-text-secondary)
       text-light-primary-color: var(--text-strong)
-      dark-primary-color: var(--clay-600)
-      darker-primary-color: var(--clay-700)
-      light-primary-color: var(--clay-200)
+      dark-primary-color: var(--pear-600)
+      darker-primary-color: var(--pear-700)
+      light-primary-color: var(--pear-200)
       outline-color: var(--border-soft)
       outline-hover-color: var(--border-strong)
       shadow-color: "rgba(20, 32, 22, 0.16)"
       scrollbar-thumb-color: var(--sand-400)
       clear-background-color: var(--card-background-color)
-      rgb-primary-color: "176, 86, 59"
-      rgb-accent-color: "176, 86, 59"
+      rgb-primary-color: "142, 33, 82"
+      rgb-accent-color: "142, 33, 82"
       rgb-primary-text-color: "15, 22, 18"
       rgb-secondary-text-color: "92, 100, 94"
       rgb-text-primary-color: "251, 246, 236"
       rgb-card-background-color: "255, 252, 245"
-      rgb-warning-color: "143, 99, 32"
+      rgb-warning-color: "140, 96, 31"
       rgb-error-color: "168, 73, 44"
       rgb-success-color: "47, 74, 58"
       rgb-info-color: "47, 68, 89"
@@ -460,10 +472,10 @@ Sabino:
       energy-grid-return-color: "#756B81"
       energy-solar-color: "#B58235"
       energy-non-fossil-color: "#6B8772"
-      energy-battery-out-color: "#2F5A54"
+      energy-battery-out-color: "#02646D"
       energy-battery-in-color: "#9C6B7A"
       energy-gas-color: "#9B5626"
-      energy-water-color: "#3D6B65"
+      energy-water-color: "#2A7C83"
       red-color: "#A8492C"
       pink-color: "#9C6B7A"
       purple-color: "#756B81"
@@ -471,12 +483,12 @@ Sabino:
       indigo-color: "#2F4459"
       blue-color: "#4E6A87"
       light-blue-color: "#4E6A87"
-      cyan-color: "#3D6B65"
-      teal-color: "#2F5A54"
+      cyan-color: "#2A7C83"
+      teal-color: "#02646D"
       green-color: "#6B8772"
       light-green-color: "#7D9A84"
       lime-color: "#4A5A3C"
-      yellow-color: "#8F6320"
+      yellow-color: "#8C601F"
       amber-color: "#B58235"
       orange-color: "#9B5626"
       deep-orange-color: "#B85A3E"
@@ -489,17 +501,17 @@ Sabino:
       white-color: "#FBF6EC"
       color-1: "#4E6A87"
       color-2: "#B58235"
-      color-3: "#B85A3E"
-      color-4: "#3D6B65"
+      color-3: "#8E2152"
+      color-4: "#2A7C83"
       color-5: "#756B81"
       color-6: "#9C6B7A"
       color-7: "#9B5626"
       color-8: "#2F4459"
       color-9: "#6B8772"
       color-10: "#7C4E5E"
-      color-11: "#8F6320"
+      color-11: "#8C601F"
       color-12: "#A8492C"
-      color-13: "#2F5A54"
+      color-13: "#02646D"
       color-14: "#C76B4D"
       color-15: "#436155"
       color-16: "#4A5A3C"
@@ -515,17 +527,17 @@ Sabino:
       color-26: "#D4A24C"
       color-27: "#4E6A87"
       color-28: "#B58235"
-      color-29: "#B85A3E"
-      color-30: "#3D6B65"
+      color-29: "#8E2152"
+      color-30: "#2A7C83"
       color-31: "#756B81"
       color-32: "#9C6B7A"
       color-33: "#9B5626"
       color-34: "#2F4459"
       color-35: "#6B8772"
       color-36: "#7C4E5E"
-      color-37: "#8F6320"
+      color-37: "#8C601F"
       color-38: "#A8492C"
-      color-39: "#2F5A54"
+      color-39: "#02646D"
       color-40: "#C76B4D"
       color-41: "#436155"
       color-42: "#4A5A3C"
@@ -569,7 +581,7 @@ Sabino:
       state-climate-cool-color: var(--dusk-500)
       state-climate-dry-color: var(--warn)
       state-climate-fan_only-color: var(--cyan-color)
-      state-climate-heat-color: var(--clay-600)
+      state-climate-heat-color: var(--ha-color-red-30)
       state-climate-heat-cool-color: var(--state-climate-heat_cool-color)
       state-cover-active-color: var(--purple-color)
       state-device_tracker-active-color: var(--blue-color)
@@ -679,22 +691,22 @@ Sabino:
       codemirror-keyword: "#7C4E5E"
       codemirror-operator: "#3D4540"
       codemirror-variable: "#0F1612"
-      codemirror-variable-2: "#8F6320"
-      codemirror-variable-3: "#2F5A54"
+      codemirror-variable-2: "#8C601F"
+      codemirror-variable-3: "#02646D"
       codemirror-builtin: "#2F4459"
       codemirror-atom: "#7C4E5E"
-      codemirror-number: "#8F6320"
+      codemirror-number: "#8C601F"
       codemirror-def: "#2F4459"
-      codemirror-string: "#2F5A54"
+      codemirror-string: "#02646D"
       codemirror-string-2: "#A8492C"
       codemirror-string2: "#A8492C"
       codemirror-comment: "#5C645E"
       codemirror-tag: "#2F4A3A"
       codemirror-meta: "#5C645E"
-      codemirror-attribute: "#8F6320"
-      codemirror-property: "#8F6320"
+      codemirror-attribute: "#8C601F"
+      codemirror-property: "#8C601F"
       codemirror-qualifier: "#A8492C"
-      codemirror-type: "#2F5A54"
+      codemirror-type: "#02646D"
       weather-icon-sun-color: "#D4A24C"
       weather-icon-moon-color: "#C08F3D"
       weather-icon-cloud-back-color: "#A6ACA6"
@@ -706,7 +718,7 @@ Sabino:
       ha-picture-card-text-color: "#FBF6EC"
       ha-picture-icon-button-color: "#CFD2CC"
       ha-picture-icon-button-on-color: "#E8C988"
-      ha-label-badge-label-color: var(--text-on-clay)
+      ha-label-badge-label-color: var(--text-on-brand)
       state-icon-hover-color: "rgba(20, 32, 22, 0.04)"
       bubble-state-climate-heat-color: var(--state-climate-heat-color)
       bubble-state-climate-cool-color: var(--state-climate-cool-color)
@@ -715,87 +727,96 @@ Sabino:
       bubble-state-climate-dry-color: var(--state-climate-dry-color)
       bubble-state-climate-fan-only-color: var(--state-climate-fan_only-color)
       bubble-sub-button-dark-text-color: var(--ink-900)
-      bubble-sub-button-light-text-color: var(--clay-50)
+      bubble-sub-button-light-text-color: var(--pear-50)
 
       # ---- Legacy paper-font overrides ----
       card-mod-root: |
         :host {
-          --paper-font-common-base: 400 14px 'Hanken Grotesk', sans-serif !important;
-          --paper-font-body1: 400 14px 'Hanken Grotesk', sans-serif !important;
-          --paper-font-button: 500 14px 'Hanken Grotesk', sans-serif !important;
-          --paper-font-caption: 400 12px 'Hanken Grotesk', sans-serif !important;
-          --paper-font-headline: 500 28px 'Newsreader', serif !important;
-          --paper-font-subhead: 500 22px 'Newsreader', serif !important;
-          --paper-font-title: 500 18px 'Newsreader', serif !important;
+          --paper-font-common-base: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-body1: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-button: 500 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-caption: 400 12px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-headline: 600 28px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-subhead: 600 22px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-title: 600 18px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
         }
 
     dark:
       # Same token/alias/mapping names as light; only the values below differ.
-      # Sabino Night palette (deep green surfaces, sand text, gold brand/accent),
-      # with shadows tinted by Sabino's own shadow color #142016.
-      clay-50: "#14201A"
-      clay-100: "#33241F"
-      clay-200: "#422E27"
-      clay-300: "#D88068"
-      clay-400: "#AD8642"
-      clay-500: "#B8904A"
-      clay-600: "#C49C55"
-      clay-700: "#E8C988"
+      # Sabino Night palette (canyon purple surfaces, sand text, cactus bloom brand),
+      # with shadows tinted purple-black #0A0410.
+      pear-50: "#1A0F20"
+      pear-100: "#472335"
+      pear-200: "#5D2E44"
+      pear-300: "#CF6E95"
+      pear-400: "#E07DA4"
+      pear-500: "#F08EB4"
+      pear-600: "#F4A1C0"
+      pear-700: "#FABDD2"
+      # The brand ramp was clay-* before 2.0. The old names still work.
+      clay-50: var(--pear-50)
+      clay-100: var(--pear-100)
+      clay-200: var(--pear-200)
+      clay-300: var(--pear-300)
+      clay-400: var(--pear-400)
+      clay-500: var(--pear-500)
+      clay-600: var(--pear-600)
+      clay-700: var(--pear-700)
       sage-50: "#E6EAE2"
       sage-100: "#DCE3DA"
       sage-200: "#B6C4B8"
       sage-300: "#90A595"
-      sage-400: "#90A595"
-      sage-500: "#7D9A84"
+      sage-400: "#78AD8A"
+      sage-500: "#8EC39F"
       sage-600: "#6B8772"
       sage-700: "#436155"
-      agave-100: "#C3DDD7"
-      agave-300: "#7FAFA6"
-      agave-500: "#7FAFA6"
-      agave-700: "#3D6B65"
+      agave-100: "#C4E3E2"
+      agave-300: "#6FB5B6"
+      agave-500: "#71C9C8"
+      agave-700: "#2F7F84"
       dusk-100: "#C0CFDD"
       dusk-300: "#93AAC0"
-      dusk-500: "#93AAC0"
-      dusk-700: "#4E6A87"
+      dusk-500: "#98B9EB"
+      dusk-700: "#5473A0"
       bloom-100: "#F0E1E5"
       bloom-300: "#DCB4BC"
       bloom-500: "#DCB4BC"
       bloom-700: "#C08F9B"
-      sand-50: "#1F3328"
-      sand-100: "#182620"
-      sand-200: "#24392E"
-      sand-300: "#2B4034"
-      sand-400: "#436155"
-      sand-500: "#5F7367"
-      sand-600: "#94A398"
-      ink-700: "#94A398"
-      ink-800: "#C3CBBE"
+      sand-50: "#291937"
+      sand-100: "#1D1028"
+      sand-200: "#342244"
+      sand-300: "#423053"
+      sand-400: "#756385"
+      sand-500: "#887995"
+      sand-600: "#AEA2B9"
+      ink-700: "#AEA2B9"
+      ink-800: "#D5C9D4"
       ink-900: "#F1EADB"
-      grad-sunset: "linear-gradient(120deg, #DE9459 0%, #C08F9B 100%)"
-      grad-warmth: "linear-gradient(120deg, #E8C988 0%, #D88068 100%)"
-      grad-cool: "linear-gradient(120deg, #93AAC0 0%, #7FAFA6 100%)"
-      grad-meadow: "linear-gradient(120deg, #B6C4B8 0%, #7D9A84 100%)"
-      grad-dawn: "linear-gradient(140deg, #182620 0%, #24392E 60%, #2B4034 100%)"
+      grad-sunset: "linear-gradient(120deg, #E8C17A 0%, #F08EB4 100%)"
+      grad-warmth: "linear-gradient(120deg, #F2D9A6 0%, #E88064 100%)"
+      grad-cool: "linear-gradient(120deg, #98B9EB 0%, #71C9C8 100%)"
+      grad-meadow: "linear-gradient(120deg, #BFE3C8 0%, #8EC39F 100%)"
+      grad-dawn: "linear-gradient(140deg, #1D1028 0%, #342244 60%, #472335 100%)"
       radius-xs: "6px"
       radius-sm: "10px"
       radius-md: "16px"
       radius-lg: "22px"
       radius-xl: "30px"
       radius-pill: "999px"
-      shadow-sm: "0 1px 2px rgba(20, 32, 22, 0.24)"
-      shadow-md: "0 4px 14px rgba(20, 32, 22, 0.32)"
-      shadow-lg: "0 14px 34px rgba(20, 32, 22, 0.40)"
-      shadow-glow: "0 6px 22px rgba(184, 144, 74, 0.45)"
-      shadow-inset: "inset 0 1px 3px rgba(20, 32, 22, 0.30)"
+      shadow-sm: "0 1px 2px rgba(10, 4, 16, 0.36)"
+      shadow-md: "0 4px 14px rgba(10, 4, 16, 0.42)"
+      shadow-lg: "0 14px 34px rgba(10, 4, 16, 0.52)"
+      shadow-glow: "0 6px 22px rgba(232, 193, 122, 0.30)"
+      shadow-inset: "inset 0 1px 3px rgba(10, 4, 16, 0.30)"
       blur-panel: "blur(16px)"
-      scrim: "rgba(15, 22, 18, 0.55)"
+      scrim: "rgba(14, 6, 20, 0.60)"
       ease-out: cubic-bezier(0.22, 0.61, 0.36, 1)
       ease-soft: cubic-bezier(0.4, 0.0, 0.2, 1)
       dur-fast: "140ms"
       dur-base: "240ms"
       dur-slow: "420ms"
-      font-display: "'Newsreader', Georgia, serif"
-      font-ui: "'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
+      font-display: "'Funnel Display', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
+      font-ui: "'Geist', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
       font-mono: "'JetBrains Mono', ui-monospace, monospace"
 
       surface-app: var(--sand-100)
@@ -806,21 +827,22 @@ Sabino:
       text-body: var(--ink-800)
       text-muted: var(--ink-700)
       text-subtle: var(--sand-600)
-      text-on-clay: var(--clay-50)
+      text-on-brand: var(--pear-50)
+      text-on-clay: var(--text-on-brand)
       text-inverse: var(--sand-50)
-      brand: var(--clay-500)
-      brand-hover: var(--clay-600)
-      brand-press: var(--clay-700)
+      brand: var(--pear-500)
+      brand-hover: var(--pear-600)
+      brand-press: var(--pear-700)
       accent: var(--sage-400)
       accent-hover: var(--sage-500)
-      border-soft: "#2B4034"
-      border-strong: "#334A3D"
-      ring: "rgba(184, 144, 74, 0.35)"
+      border-soft: "#423053"
+      border-strong: "#594769"
+      ring: "rgba(240, 142, 180, 0.40)"
       ok: var(--sage-500)
-      warn: "#DE9459"
-      alert: "#D88068"
+      warn: "#E5BE77"
+      alert: "#E88064"
       info: var(--dusk-500)
-      on-glow: "#B8904A"
+      on-glow: "#E8C17A"
       off-dim: var(--sand-400)
 
       # ---- Sonora additions (design-system tokens; not read by HA itself) ----
@@ -831,17 +853,18 @@ Sabino:
       gold-500: "#D4A24C"
       gold-600: "#B58235"
       gold-700: "#8F6320"
-      on-glow-ink: "#14201A"
-      ok-ink: var(--sage-300)
-      tint-clay: var(--clay-100)
-      tint-ok: "#243A2D"
-      tint-warn: "#33241F"
-      tint-alert: "#33241F"
-      tint-info: "#243445"
+      on-glow-ink: "#1A0F20"
+      ok-ink: var(--ok)
+      tint-pear: var(--pear-100)
+      tint-clay: var(--tint-pear)
+      tint-ok: "#1E3327"
+      tint-warn: "#3B2E18"
+      tint-alert: "#45231A"
+      tint-info: "#203149"
       tint-neutral: var(--sand-200)
       knob: var(--ink-900)
       logo-body: "#FBF6EC"
-      logo-sun: "#D4A24C"
+      logo-sun: var(--pear-500)
 
       primary-color: var(--brand)
       accent-color: var(--brand)
@@ -851,7 +874,7 @@ Sabino:
       divider-color: var(--border-soft)
       primary-text-color: var(--text-strong)
       secondary-text-color: var(--text-muted)
-      text-primary-color: var(--text-on-clay)
+      text-primary-color: var(--text-on-brand)
       disabled-text-color: var(--sand-500)
       state-icon-color: var(--text-muted)
       state-icon-active-color: var(--brand)
@@ -898,63 +921,63 @@ Sabino:
 
       # ---- Sabino full-color overrides ----
       # Every color variable HA frontend 20260930.4 (HA 2026.10) defines, plus component-level
-      # color hooks and Bubble Card climate/sub-button hooks. Generated by full.py; see color-audit.md
+      # color hooks and Bubble Card climate/sub-button hooks. see color-audit.md
       # and ha-defaults-not-overridden.md.
-      ha-color-black: "#14201A"
+      ha-color-black: "#180C22"
       ha-color-white: "#F1EADB"
-      ha-color-primary-05: "#33241F"
-      ha-color-primary-10: "#422E27"
-      ha-color-primary-20: "#9B5626"
-      ha-color-primary-30: "#8F6320"
-      ha-color-primary-40: "#B58235"
-      ha-color-primary-50: "#C08F3D"
-      ha-color-primary-60: "#B8904A"
-      ha-color-primary-70: "#C49C55"
-      ha-color-primary-80: "#E8C988"
-      ha-color-primary-90: "#EFD9AE"
-      ha-color-primary-95: "#F0DFBF"
-      ha-color-neutral-05: "#0F1612"
-      ha-color-neutral-10: "#28302B"
-      ha-color-neutral-20: "#3D4540"
-      ha-color-neutral-30: "#5C645E"
-      ha-color-neutral-40: "#5F7367"
-      ha-color-neutral-50: "#7E8D82"
-      ha-color-neutral-60: "#94A398"
-      ha-color-neutral-70: "#A6ACA6"
-      ha-color-neutral-80: "#D6D0C0"
-      ha-color-neutral-90: "#E4DFD1"
-      ha-color-neutral-95: "#F6EBD5"
-      ha-color-orange-05: "#33241F"
-      ha-color-orange-10: "#422E27"
-      ha-color-orange-20: "#9B5626"
-      ha-color-orange-30: "#8F6320"
-      ha-color-orange-40: "#B58235"
-      ha-color-orange-50: "#C08F3D"
-      ha-color-orange-60: "#DE9459"
-      ha-color-orange-70: "#D4A24C"
-      ha-color-orange-80: "#E8C988"
-      ha-color-orange-90: "#F0DFBF"
-      ha-color-orange-95: "#F6EBD5"
-      ha-color-red-05: "#33241F"
-      ha-color-red-10: "#422E27"
+      ha-color-primary-05: "#3A1D33"
+      ha-color-primary-10: "#472335"
+      ha-color-primary-20: "#5D2E44"
+      ha-color-primary-30: "#8A3F63"
+      ha-color-primary-40: "#CF6E95"
+      ha-color-primary-50: "#E07DA4"
+      ha-color-primary-60: "#F08EB4"
+      ha-color-primary-70: "#F4A1C0"
+      ha-color-primary-80: "#FABDD2"
+      ha-color-primary-90: "#FBD3E1"
+      ha-color-primary-95: "#FDE6EE"
+      ha-color-neutral-05: "#180C22"
+      ha-color-neutral-10: "#342244"
+      ha-color-neutral-20: "#423053"
+      ha-color-neutral-30: "#594769"
+      ha-color-neutral-40: "#756385"
+      ha-color-neutral-50: "#887995"
+      ha-color-neutral-60: "#AEA2B9"
+      ha-color-neutral-70: "#BFB4C8"
+      ha-color-neutral-80: "#D5C9D4"
+      ha-color-neutral-90: "#E4DCE3"
+      ha-color-neutral-95: "#F1EADB"
+      ha-color-orange-05: "#3B2E18"
+      ha-color-orange-10: "#4F3F23"
+      ha-color-orange-20: "#8C601F"
+      ha-color-orange-30: "#A87A35"
+      ha-color-orange-40: "#B8904A"
+      ha-color-orange-50: "#D4A24C"
+      ha-color-orange-60: "#E5BE77"
+      ha-color-orange-70: "#EDCB8E"
+      ha-color-orange-80: "#F2D9A6"
+      ha-color-orange-90: "#F6E5C4"
+      ha-color-orange-95: "#F9EFDC"
+      ha-color-red-05: "#45231A"
+      ha-color-red-10: "#582E22"
       ha-color-red-20: "#8F4129"
       ha-color-red-30: "#A8492C"
-      ha-color-red-40: "#B85A3E"
-      ha-color-red-50: "#C76B4D"
-      ha-color-red-60: "#D88068"
-      ha-color-red-70: "#ECB6A2"
-      ha-color-red-80: "#EFD6CC"
-      ha-color-red-90: "#F5E3DC"
+      ha-color-red-40: "#C25E42"
+      ha-color-red-50: "#D77257"
+      ha-color-red-60: "#E88064"
+      ha-color-red-70: "#F4B8A4"
+      ha-color-red-80: "#F6CDBF"
+      ha-color-red-90: "#F9E0D8"
       ha-color-red-95: "#FBF6EC"
-      ha-color-green-05: "#0F1612"
-      ha-color-green-10: "#1F3328"
-      ha-color-green-20: "#243A2D"
-      ha-color-green-30: "#2F4A3A"
-      ha-color-green-40: "#3A5A46"
-      ha-color-green-50: "#436155"
-      ha-color-green-60: "#6B8772"
-      ha-color-green-70: "#7D9A84"
-      ha-color-green-80: "#B6C4B8"
+      ha-color-green-05: "#1E3327"
+      ha-color-green-10: "#2B4637"
+      ha-color-green-20: "#3A5A46"
+      ha-color-green-30: "#4A6B59"
+      ha-color-green-40: "#5B8069"
+      ha-color-green-50: "#6B8772"
+      ha-color-green-60: "#78AD8A"
+      ha-color-green-70: "#8EC39F"
+      ha-color-green-80: "#BFE3C8"
       ha-color-green-90: "#DCE3DA"
       ha-color-green-95: "#E6EAE2"
       ha-color-focus: var(--brand)
@@ -1032,7 +1055,7 @@ Sabino:
       ha-color-fill-success-loud-active: var(--ha-color-green-70)
       ha-color-on-primary-quiet: var(--brand)
       ha-color-on-primary-normal: var(--brand)
-      ha-color-on-primary-loud: var(--text-on-clay)
+      ha-color-on-primary-loud: var(--text-on-brand)
       ha-color-on-neutral-quiet: var(--text-muted)
       ha-color-on-neutral-normal: var(--ink-800)
       ha-color-on-neutral-loud: var(--text-inverse)
@@ -1041,16 +1064,16 @@ Sabino:
       ha-color-on-disabled-loud: var(--ha-color-neutral-50)
       ha-color-on-danger-quiet: var(--ha-color-red-70)
       ha-color-on-danger-normal: var(--ha-color-red-70)
-      ha-color-on-danger-loud: var(--text-on-clay)
+      ha-color-on-danger-loud: var(--text-on-brand)
       ha-color-on-warning-quiet: var(--ha-color-orange-60)
       ha-color-on-warning-normal: var(--ha-color-orange-60)
-      ha-color-on-warning-loud: var(--text-on-clay)
+      ha-color-on-warning-loud: var(--text-on-brand)
       ha-color-on-success-quiet: var(--ha-color-green-80)
       ha-color-on-success-normal: var(--ha-color-green-80)
-      ha-color-on-success-loud: var(--text-on-clay)
+      ha-color-on-success-loud: var(--text-on-brand)
       ha-color-surface-default: var(--surface-card)
       ha-color-surface-low: var(--surface-app)
-      ha-color-surface-lower: var(--clay-50)
+      ha-color-surface-lower: var(--pear-50)
       ha-color-surface-default-inverted: "#FFFCF5"
       ha-color-surface-low-inverted: "#FBF6EC"
       ha-color-surface-lower-inverted: "#F6EBD5"
@@ -1058,7 +1081,7 @@ Sabino:
       ha-color-form-background: var(--sand-200)
       ha-color-form-background-hover: var(--sand-300)
       ha-color-form-background-disabled: var(--surface-app)
-      ha-color-shadow-scrollable-fade: "rgba(20, 32, 22, 0.32)"
+      ha-color-shadow-scrollable-fade: "rgba(10, 4, 16, 0.36)"
       ha-color-border-normal: var(--ha-color-border-primary-normal)
       wa-color-brand-fill-loud: var(--ha-color-fill-primary-loud-resting)
       wa-color-brand-fill-normal: var(--ha-color-fill-primary-normal-resting)
@@ -1111,30 +1134,30 @@ Sabino:
       wa-color-surface-raised: var(--card-background-color)
       wa-color-surface-border: var(--ha-color-border-neutral-quiet)
       wa-focus-ring-color: var(--ha-color-focus)
-      wa-shadow-l: "4px 8px 12px 0 rgba(20, 32, 22, 0.6)"
+      wa-shadow-l: "4px 8px 12px 0 rgba(10, 4, 16, 0.6)"
       wa-form-control-background-color: var(--wa-color-surface-raised)
       wa-form-control-border-color: var(--ha-color-border-neutral-quiet)
       wa-form-control-value-color: var(--primary-text-color)
       wa-form-control-placeholder-color: var(--ha-color-text-secondary)
-      text-light-primary-color: var(--clay-50)
-      dark-primary-color: var(--clay-400)
-      darker-primary-color: "#B58235"
-      light-primary-color: var(--clay-700)
+      text-light-primary-color: var(--pear-50)
+      dark-primary-color: var(--pear-400)
+      darker-primary-color: var(--pear-400)
+      light-primary-color: var(--pear-700)
       outline-color: var(--border-soft)
       outline-hover-color: var(--border-strong)
-      shadow-color: "rgba(20, 32, 22, 0.48)"
+      shadow-color: "rgba(10, 4, 16, 0.52)"
       scrollbar-thumb-color: var(--sand-400)
       clear-background-color: var(--primary-background-color)
-      rgb-primary-color: "184, 144, 74"
-      rgb-accent-color: "184, 144, 74"
+      rgb-primary-color: "240, 142, 180"
+      rgb-accent-color: "240, 142, 180"
       rgb-primary-text-color: "241, 234, 219"
-      rgb-secondary-text-color: "148, 163, 152"
-      rgb-text-primary-color: "20, 32, 26"
-      rgb-card-background-color: "31, 51, 40"
-      rgb-warning-color: "222, 148, 89"
-      rgb-error-color: "216, 128, 104"
-      rgb-success-color: "125, 154, 132"
-      rgb-info-color: "147, 170, 192"
+      rgb-secondary-text-color: "174, 162, 185"
+      rgb-text-primary-color: "24, 12, 34"
+      rgb-card-background-color: "41, 25, 55"
+      rgb-warning-color: "237, 163, 108"
+      rgb-error-color: "232, 128, 100"
+      rgb-success-color: "142, 195, 159"
+      rgb-info-color: "152, 185, 235"
       label-badge-grey: var(--grey-color)
       label-badge-background-color: var(--card-background-color)
       label-badge-text-color: var(--text-body)
@@ -1171,91 +1194,91 @@ Sabino:
       input-label-ink-color: var(--text-muted)
       input-disabled-ink-color: var(--disabled-text-color)
       input-dropdown-icon-color: var(--text-muted)
-      energy-grid-consumption-color: "#93AAC0"
-      energy-grid-return-color: "#A99CAE"
-      energy-solar-color: "#E8C988"
-      energy-non-fossil-color: "#7D9A84"
-      energy-battery-out-color: "#7FAFA6"
-      energy-battery-in-color: "#DCB4BC"
-      energy-gas-color: "#DE9459"
-      energy-water-color: "#A9CCC4"
-      red-color: "#D88068"
-      pink-color: "#DCB4BC"
-      purple-color: "#A99CAE"
-      deep-purple-color: "#C08F9B"
-      indigo-color: "#93AAC0"
-      blue-color: "#93AAC0"
-      light-blue-color: "#C0CFDD"
-      cyan-color: "#A9CCC4"
-      teal-color: "#7FAFA6"
-      green-color: "#7D9A84"
-      light-green-color: "#B6C4B8"
-      lime-color: "#C3CBBE"
-      yellow-color: "#E8C988"
-      amber-color: "#D4A24C"
-      orange-color: "#DE9459"
-      deep-orange-color: "#C76B4D"
+      energy-grid-consumption-color: "#98B9EB"
+      energy-grid-return-color: "#C4A8EC"
+      energy-solar-color: "#F2D9A6"
+      energy-non-fossil-color: "#8EC39F"
+      energy-battery-out-color: "#84C9C8"
+      energy-battery-in-color: "#F5C4DA"
+      energy-gas-color: "#EDA36C"
+      energy-water-color: "#B5E3E2"
+      red-color: "#E88064"
+      pink-color: "#F5C4DA"
+      purple-color: "#C4A8EC"
+      deep-purple-color: "#E694BB"
+      indigo-color: "#98B9EB"
+      blue-color: "#98B9EB"
+      light-blue-color: "#C6D8F6"
+      cyan-color: "#B5E3E2"
+      teal-color: "#84C9C8"
+      green-color: "#8EC39F"
+      light-green-color: "#BFE3C8"
+      lime-color: "#C9D68C"
+      yellow-color: "#F2D9A6"
+      amber-color: "#E5BE77"
+      orange-color: "#EDA36C"
+      deep-orange-color: "#D77257"
       brown-color: "#C08F3D"
       light-grey-color: "#CFD2CC"
-      grey-color: "#94A398"
-      dark-grey-color: "#7E8D82"
-      blue-grey-color: "#90A595"
-      black-color: "#14201A"
+      grey-color: "#AEA2B9"
+      dark-grey-color: "#887995"
+      blue-grey-color: "#AEA2B9"
+      black-color: "#180C22"
       white-color: "#F1EADB"
-      color-1: "#93AAC0"
-      color-2: "#D4A24C"
-      color-3: "#D88068"
-      color-4: "#7FAFA6"
-      color-5: "#A99CAE"
-      color-6: "#DCB4BC"
+      color-1: "#98B9EB"
+      color-2: "#E5BE77"
+      color-3: "#E88064"
+      color-4: "#84C9C8"
+      color-5: "#C4A8EC"
+      color-6: "#F5C4DA"
       color-7: "#C08F3D"
-      color-8: "#C0CFDD"
-      color-9: "#7D9A84"
-      color-10: "#E8C988"
-      color-11: "#C08F9B"
-      color-12: "#DE9459"
-      color-13: "#A9CCC4"
-      color-14: "#B6C4B8"
-      color-15: "#ECB6A2"
-      color-16: "#C76B4D"
-      color-17: "#E0B15F"
-      color-18: "#C3DDD7"
-      color-19: "#90A595"
+      color-8: "#C6D8F6"
+      color-9: "#8EC39F"
+      color-10: "#F2D9A6"
+      color-11: "#E694BB"
+      color-12: "#EDA36C"
+      color-13: "#B5E3E2"
+      color-14: "#BFE3C8"
+      color-15: "#F4B8A4"
+      color-16: "#D77257"
+      color-17: "#F08EB4"
+      color-18: "#D0EEED"
+      color-19: "#78AD8A"
       color-20: "#EFD9AE"
       color-21: "#B58235"
       color-22: "#6B8772"
-      color-23: "#DCE3DA"
+      color-23: "#E6DFD6"
       color-24: "#F0DFBF"
-      color-25: "#93AAC0"
-      color-26: "#D4A24C"
-      color-27: "#D88068"
-      color-28: "#7FAFA6"
-      color-29: "#A99CAE"
-      color-30: "#DCB4BC"
+      color-25: "#98B9EB"
+      color-26: "#E5BE77"
+      color-27: "#E88064"
+      color-28: "#84C9C8"
+      color-29: "#C4A8EC"
+      color-30: "#F5C4DA"
       color-31: "#C08F3D"
-      color-32: "#C0CFDD"
-      color-33: "#7D9A84"
-      color-34: "#E8C988"
-      color-35: "#C08F9B"
-      color-36: "#DE9459"
-      color-37: "#A9CCC4"
-      color-38: "#B6C4B8"
-      color-39: "#ECB6A2"
-      color-40: "#C76B4D"
-      color-41: "#E0B15F"
-      color-42: "#C3DDD7"
-      color-43: "#90A595"
+      color-32: "#C6D8F6"
+      color-33: "#8EC39F"
+      color-34: "#F2D9A6"
+      color-35: "#E694BB"
+      color-36: "#EDA36C"
+      color-37: "#B5E3E2"
+      color-38: "#BFE3C8"
+      color-39: "#F4B8A4"
+      color-40: "#D77257"
+      color-41: "#F08EB4"
+      color-42: "#D0EEED"
+      color-43: "#78AD8A"
       color-44: "#EFD9AE"
       color-45: "#B58235"
       color-46: "#6B8772"
-      color-47: "#DCE3DA"
+      color-47: "#E6DFD6"
       color-48: "#F0DFBF"
-      color-49: "#93AAC0"
-      color-50: "#D4A24C"
-      color-51: "#D88068"
-      color-52: "#7FAFA6"
-      color-53: "#A99CAE"
-      color-54: "#DCB4BC"
+      color-49: "#98B9EB"
+      color-50: "#E5BE77"
+      color-51: "#E88064"
+      color-52: "#84C9C8"
+      color-53: "#C4A8EC"
+      color-54: "#F5C4DA"
       state-alarm_control_panel-armed_away-color: var(--green-color)
       state-alarm_control_panel-armed_custom_bypass-color: var(--green-color)
       state-alarm_control_panel-armed_home-color: var(--green-color)
@@ -1284,7 +1307,7 @@ Sabino:
       state-climate-cool-color: var(--dusk-500)
       state-climate-dry-color: var(--warn)
       state-climate-fan_only-color: var(--cyan-color)
-      state-climate-heat-color: "#DC9079"
+      state-climate-heat-color: "#E88064"
       state-climate-heat-cool-color: var(--state-climate-heat_cool-color)
       state-cover-active-color: var(--purple-color)
       state-device_tracker-active-color: var(--blue-color)
@@ -1391,37 +1414,37 @@ Sabino:
       ha-assist-chip-filled-container-color: "rgba(var(--rgb-primary-text-color), 0.15)"
       ha-assist-chip-active-container-color: "rgba(var(--rgb-primary-color), 0.15)"
       chip-background-color: "rgba(var(--rgb-primary-text-color), 0.15)"
-      codemirror-keyword: "#C08F9B"
-      codemirror-operator: "#C3CBBE"
+      codemirror-keyword: "#E694BB"
+      codemirror-operator: "#D5C9D4"
       codemirror-variable: "#F1EADB"
-      codemirror-variable-2: "#E8C988"
-      codemirror-variable-3: "#A9CCC4"
-      codemirror-builtin: "#93AAC0"
-      codemirror-atom: "#C08F9B"
-      codemirror-number: "#D4A24C"
-      codemirror-def: "#93AAC0"
-      codemirror-string: "#7FAFA6"
-      codemirror-string-2: "#D88068"
-      codemirror-string2: "#D88068"
-      codemirror-comment: "#94A398"
-      codemirror-tag: "#B6C4B8"
-      codemirror-meta: "#94A398"
-      codemirror-attribute: "#E8C988"
-      codemirror-property: "#E8C988"
-      codemirror-qualifier: "#D88068"
-      codemirror-type: "#A9CCC4"
-      weather-icon-sun-color: "#E8C988"
-      weather-icon-moon-color: "#E8C988"
-      weather-icon-cloud-back-color: "#94A398"
-      weather-icon-cloud-front-color: "#C3CBBE"
-      weather-icon-rain-color: "#93AAC0"
+      codemirror-variable-2: "#F2D9A6"
+      codemirror-variable-3: "#B5E3E2"
+      codemirror-builtin: "#98B9EB"
+      codemirror-atom: "#E694BB"
+      codemirror-number: "#E5BE77"
+      codemirror-def: "#98B9EB"
+      codemirror-string: "#84C9C8"
+      codemirror-string-2: "#E88064"
+      codemirror-string2: "#E88064"
+      codemirror-comment: "#AEA2B9"
+      codemirror-tag: "#BFE3C8"
+      codemirror-meta: "#AEA2B9"
+      codemirror-attribute: "#F2D9A6"
+      codemirror-property: "#F2D9A6"
+      codemirror-qualifier: "#E88064"
+      codemirror-type: "#B5E3E2"
+      weather-icon-sun-color: "#F2D9A6"
+      weather-icon-moon-color: "#F2D9A6"
+      weather-icon-cloud-back-color: "#AEA2B9"
+      weather-icon-cloud-front-color: "#D5C9D4"
+      weather-icon-rain-color: "#98B9EB"
       weather-icon-snow-color: "#F1EADB"
-      weather-icon-snow-stroke-color: "#C0CFDD"
-      ha-picture-card-background-color: "rgba(15, 22, 18, 0.38)"
+      weather-icon-snow-stroke-color: "#C6D8F6"
+      ha-picture-card-background-color: "rgba(14, 6, 20, 0.45)"
       ha-picture-card-text-color: "#FBF6EC"
       ha-picture-icon-button-color: "#CFD2CC"
-      ha-picture-icon-button-on-color: "#E8C988"
-      ha-label-badge-label-color: var(--text-on-clay)
+      ha-picture-icon-button-on-color: "#F2D9A6"
+      ha-label-badge-label-color: var(--text-on-brand)
       state-icon-hover-color: "rgba(241, 234, 219, 0.06)"
       bubble-state-climate-heat-color: var(--state-climate-heat-color)
       bubble-state-climate-cool-color: var(--state-climate-cool-color)
@@ -1429,16 +1452,16 @@ Sabino:
       bubble-state-climate-auto-color: var(--state-climate-auto-color)
       bubble-state-climate-dry-color: var(--state-climate-dry-color)
       bubble-state-climate-fan-only-color: var(--state-climate-fan_only-color)
-      bubble-sub-button-dark-text-color: var(--clay-50)
+      bubble-sub-button-dark-text-color: var(--pear-50)
       bubble-sub-button-light-text-color: var(--ink-900)
 
       card-mod-root: |
         :host {
-          --paper-font-common-base: 400 14px 'Hanken Grotesk', sans-serif !important;
-          --paper-font-body1: 400 14px 'Hanken Grotesk', sans-serif !important;
-          --paper-font-button: 500 14px 'Hanken Grotesk', sans-serif !important;
-          --paper-font-caption: 400 12px 'Hanken Grotesk', sans-serif !important;
-          --paper-font-headline: 500 28px 'Newsreader', serif !important;
-          --paper-font-subhead: 500 22px 'Newsreader', serif !important;
-          --paper-font-title: 500 18px 'Newsreader', serif !important;
+          --paper-font-common-base: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-body1: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-button: 500 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-caption: 400 12px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-headline: 600 28px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-subhead: 600 22px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-title: 600 18px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
         }
