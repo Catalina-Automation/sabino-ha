@@ -12,7 +12,9 @@
 # inside card-mod's shadow root, where Chromium ignores @font-face and @import.
 Sabino:
   card-mod-theme: Sabino
-  modes:
+  # The heading font is the only thing Sabino Serif (end of file) changes.
+  font-display: "'Funnel Display', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
+  modes: &sabino-modes
     light:
       # ---- Raw tokens (exposed as CSS custom properties so dashboard
       #      `styles:` / card-mod blocks can reference them directly) ----
@@ -86,7 +88,6 @@ Sabino:
       dur-fast: "140ms"
       dur-base: "240ms"
       dur-slow: "420ms"
-      font-display: "'Funnel Display', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
       font-ui: "'Geist', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
       font-mono: "'JetBrains Mono', ui-monospace, monospace"
 
@@ -183,6 +184,7 @@ Sabino:
       primary-font-family: var(--font-ui)
       ha-font-family-body: var(--font-ui)
       ha-font-family-heading: var(--font-display)
+      ha-card-header-font-family: var(--font-display)
       ha-font-family-code: var(--font-mono)
 
       # ---- Bubble Card global hooks (cascade to every bubble-card instance) ----
@@ -736,9 +738,9 @@ Sabino:
           --paper-font-body1: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
           --paper-font-button: 500 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
           --paper-font-caption: 400 12px 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-headline: 600 28px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-subhead: 600 22px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-title: 600 18px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-headline: 600 28px var(--font-display) !important;
+          --paper-font-subhead: 600 22px var(--font-display) !important;
+          --paper-font-title: 600 18px var(--font-display) !important;
         }
 
     dark:
@@ -815,7 +817,6 @@ Sabino:
       dur-fast: "140ms"
       dur-base: "240ms"
       dur-slow: "420ms"
-      font-display: "'Funnel Display', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
       font-ui: "'Geist', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
       font-mono: "'JetBrains Mono', ui-monospace, monospace"
 
@@ -910,6 +911,7 @@ Sabino:
       primary-font-family: var(--font-ui)
       ha-font-family-body: var(--font-ui)
       ha-font-family-heading: var(--font-display)
+      ha-card-header-font-family: var(--font-display)
       ha-font-family-code: var(--font-mono)
 
       bubble-border-radius: var(--radius-lg)
@@ -1461,7 +1463,14 @@ Sabino:
           --paper-font-body1: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
           --paper-font-button: 500 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
           --paper-font-caption: 400 12px 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-headline: 600 28px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-subhead: 600 22px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-title: 600 18px 'Funnel Display', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-headline: 600 28px var(--font-display) !important;
+          --paper-font-subhead: 600 22px var(--font-display) !important;
+          --paper-font-title: 600 18px var(--font-display) !important;
         }
+
+# Sabino with Newsreader headings, the serif Sabino used before 2.0. Everything else is
+# shared with Sabino above. Newsreader comes from fonts/sabino-serif.js (see README).
+Sabino Serif:
+  card-mod-theme: Sabino Serif
+  font-display: "'Newsreader', Georgia, 'Times New Roman', serif"
+  modes: *sabino-modes

@@ -18,6 +18,11 @@ HACS updates the colors but not the fonts. If you added `sabino-fonts.js`:
 Skip this and everything still works: text stays in Hanken Grotesk, the font you have now,
 and headings use it too.
 
+**Want to keep the serif headings?** Choose the new **Sabino Serif** theme in your Profile.
+It has the 2.0 colors with Newsreader headings. Once you replace the fonts file, also add
+[`sabino-serif.js`](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-serif.js),
+as described in the [README](README.md#sabino-serif).
+
 ### What changed
 
 | | 1.x | 2.0 |
@@ -27,7 +32,8 @@ and headings use it too.
 | **Errors and heating** | Terracotta | Terracotta, now kept for these alone |
 | **Warnings at night** | Orange | Gold |
 | **Water, fans, batteries** | Dusty green-blue | Turquoise |
-| **Headings** | Newsreader, a serif | Funnel Display, a sans |
+| **Headings** | Newsreader, a serif | Funnel Display, a sans (or Newsreader, in Sabino Serif) |
+| **Card titles** | Interface font | Heading font |
 | **Interface text** | Hanken Grotesk | Geist |
 
 Sabino Day keeps its cream paper, dark ink and green. Lights that are on still glow gold.
@@ -57,6 +63,8 @@ Sabino Day keeps its cream paper, dark ink and green. Lights that are on still g
   cards made for Night.
 
 ### Prefer the old look?
+
+For the serif headings alone, use Sabino Serif. For the old colors too, go back to 1.1.3.
 
 In HACS, open Sabino, choose **⋮ › Redownload**, and pick **v1.1.3**. Keep your current
 `sabino-fonts.js`; it's the one that version uses.
