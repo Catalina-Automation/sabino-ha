@@ -1,9 +1,12 @@
 # Sabino fonts
 
 `sabino-fonts.js` is a Lovelace module that loads the Sabino theme's fonts for the
-whole page with no network: Hanken Grotesk 400–700, JetBrains Mono 400–500,
-Newsreader 400–600 and Newsreader Italic 400. Installing it is covered in the main
+whole page with no network: Funnel Display 400–700, Geist 400–700 and JetBrains
+Mono 400–500. Installing it is covered in the main
 [README](../README.md#4-add-the-fonts).
+
+`sabino-serif.js` is optional and separate, so only people who want it download it. It adds
+Newsreader 400–600 for headings in the [Sabino Serif](../README.md#sabino-serif) theme.
 
 ## Why a module and not the theme
 
@@ -21,10 +24,9 @@ download. It also re-checks the fonts when the app comes back to the foreground.
 ## Files
 
 - `*.woff2`: latin subsets of the Google Fonts releases, limited to the weights the
-  theme uses (fontTools `varLib.instancer` and `pyftsubset`). Newsreader keeps its
-  optical-size axis.
+  theme uses (fontTools `varLib.instancer` and `pyftsubset`).
 - `licenses/`: the SIL Open Font License for each family. The fonts are free to use
   and redistribute under it.
-- `build.py`: writes `sabino-fonts.js` from the four files. Bump `VERSION` first.
-- `sabino-fonts.js`: the built module. Don't attach it to GitHub releases: HACS installs a
+- `build.py`: writes both modules from the font files. Bump `VERSION` first.
+- `sabino-fonts.js`, `sabino-serif.js`: the built modules. Don't attach them to GitHub releases: HACS installs a
   release's attached files instead of the theme, and Sabino disappears.
