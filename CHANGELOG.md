@@ -45,6 +45,9 @@ Sabino Day keeps its cream paper, dark ink and green. Lights that are on still g
   and heat.
 - **Green got lost at night.** "Locked", "closed" and "OK" were muted green on a dark
   green background. On plum, green, gold and red all stand out.
+- **Plum, because dark purple usually leans blue.** Most purple-heavy themes do, and an
+  early draft of 2.0 did too. It looked cold next to Day. Plum leans red instead, toward
+  Day's prickly pear, so the two modes look like the same place at different hours.
 - **It was hard to read in places.** Some accent text at night fell short of the usual
   contrast guideline (4.5:1). The theme's main text, status and button colors now meet it
   in both modes.
