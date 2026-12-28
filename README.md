@@ -3,7 +3,7 @@
 # Sabino for Home Assistant
 
 **A Sonoran theme for Home Assistant**, by [Catalina Automation](https://usecatalina.ai).
-Sabino Day in canyon sand, Sabino Night in canyon plum, switching with your device.
+Sabino Day in canyon sand, Sabino Night in canyon twilight, switching with your device.
 
 [![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5?style=flat-square)](https://hacs.xyz/)
 [![Release](https://img.shields.io/github/v/release/Catalina-Automation/sabino-ha?style=flat-square&label=release)](https://github.com/Catalina-Automation/sabino-ha/releases)
@@ -40,7 +40,7 @@ Everything you can press is prickly pear by day and cactus bloom by night.
 <table>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/day.webp" alt="Sabino Day"><br><sub><b>Sabino Day</b> · canyon sand surfaces, prickly pear accent</sub></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/night.webp" alt="Sabino Night"><br><sub><b>Sabino Night</b> · canyon plum surfaces, cactus bloom accent</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/night.webp" alt="Sabino Night"><br><sub><b>Sabino Night</b> · canyon twilight surfaces, cactus bloom accent</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/day-serif.webp" alt="Sabino Serif by day"><br><sub><b>Sabino Serif, Day</b> · the same colors with Newsreader headings</sub></td>
