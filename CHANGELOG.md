@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.1
+
+- The sidebar is now set in Funnel Sans, like the rest of the interface. It was Roboto. This
+  needs [card-mod](https://github.com/thomasloven/lovelace-card-mod).
+- Removed some card-mod styles for older text that never took effect.
+- New screenshots that show Funnel Sans.
+
+The fonts are the same as in 2.2.0, so updating the theme is all you need to do.
+
 ## 2.2.0
 
 Interface text is now set in Funnel Sans, the companion to the Funnel Display headings. It was
