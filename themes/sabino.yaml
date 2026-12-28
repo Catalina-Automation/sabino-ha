@@ -748,13 +748,13 @@ Sabino:
       # Sabino Night palette (canyon twilight surfaces, sand text, cactus bloom brand),
       # with shadows tinted purple-black #0C040C.
       pear-50: "#1D0F1A"
-      pear-100: "#472335"
-      pear-200: "#5D2E44"
-      pear-300: "#CF6E95"
-      pear-400: "#E07DA4"
-      pear-500: "#F08EB4"
-      pear-600: "#F4A1C0"
-      pear-700: "#FABDD2"
+      pear-100: "#452838"
+      pear-200: "#583647"
+      pear-300: "#B77586"
+      pear-400: "#C98899"
+      pear-500: "#D99CAC"
+      pear-600: "#E2B1BE"
+      pear-700: "#EDCBD4"
       # The brand ramp was clay-* before 2.0. The old names still work.
       clay-50: var(--pear-50)
       clay-100: var(--pear-100)
@@ -794,11 +794,11 @@ Sabino:
       ink-700: "#B3A1B1"
       ink-800: "#D5C9D4"
       ink-900: "#F1EADB"
-      grad-sunset: "linear-gradient(120deg, #E8C17A 0%, #F08EB4 100%)"
-      grad-warmth: "linear-gradient(120deg, #F2D9A6 0%, #E88064 100%)"
+      grad-sunset: "linear-gradient(120deg, #EFAE7C 0%, #D99CAC 100%)"
+      grad-warmth: "linear-gradient(120deg, #EFAE7C 0%, #E88064 100%)"
       grad-cool: "linear-gradient(120deg, #98B9EB 0%, #71C9C8 100%)"
       grad-meadow: "linear-gradient(120deg, #BFE3C8 0%, #8EC39F 100%)"
-      grad-dawn: "linear-gradient(140deg, #211021 0%, #3A2139 60%, #472335 100%)"
+      grad-dawn: "linear-gradient(140deg, #211021 0%, #3A2139 60%, #452838 100%)"
       radius-xs: "6px"
       radius-sm: "10px"
       radius-md: "16px"
@@ -808,7 +808,7 @@ Sabino:
       shadow-sm: "0 1px 2px rgba(12, 4, 12, 0.36)"
       shadow-md: "0 4px 14px rgba(12, 4, 12, 0.42)"
       shadow-lg: "0 14px 34px rgba(12, 4, 12, 0.52)"
-      shadow-glow: "0 6px 22px rgba(232, 193, 122, 0.30)"
+      shadow-glow: "0 6px 22px rgba(239, 174, 124, 0.30)"
       shadow-inset: "inset 0 1px 3px rgba(12, 4, 12, 0.30)"
       blur-panel: "blur(16px)"
       scrim: "rgba(16, 6, 15, 0.60)"
@@ -838,12 +838,12 @@ Sabino:
       accent-hover: var(--sage-500)
       border-soft: "#492F48"
       border-strong: "#5F465E"
-      ring: "rgba(240, 142, 180, 0.40)"
+      ring: "rgba(217, 156, 172, 0.40)"
       ok: var(--sage-500)
       warn: "#E5BE77"
       alert: "#E88064"
       info: var(--dusk-500)
-      on-glow: "#E8C17A"
+      on-glow: "#EFAE7C"
       off-dim: var(--sand-400)
 
       # ---- Sonora additions (design-system tokens; not read by HA itself) ----
@@ -865,7 +865,7 @@ Sabino:
       tint-neutral: var(--sand-200)
       knob: var(--ink-900)
       logo-body: var(--pear-500)
-      logo-sun: "#E5BE77"
+      logo-sun: "#EFAE7C"
 
       primary-color: var(--brand)
       accent-color: var(--brand)
@@ -927,17 +927,17 @@ Sabino:
       # and ha-defaults-not-overridden.md.
       ha-color-black: "#1C0C1C"
       ha-color-white: "#F1EADB"
-      ha-color-primary-05: "#3A1D33"
-      ha-color-primary-10: "#472335"
-      ha-color-primary-20: "#5D2E44"
-      ha-color-primary-30: "#8A3F63"
-      ha-color-primary-40: "#CF6E95"
-      ha-color-primary-50: "#E07DA4"
-      ha-color-primary-60: "#F08EB4"
-      ha-color-primary-70: "#F4A1C0"
-      ha-color-primary-80: "#FABDD2"
-      ha-color-primary-90: "#FBD3E1"
-      ha-color-primary-95: "#FDE6EE"
+      ha-color-primary-05: "#381F33"
+      ha-color-primary-10: "#452838"
+      ha-color-primary-20: "#583647"
+      ha-color-primary-30: "#7F4B5C"
+      ha-color-primary-40: "#B77586"
+      ha-color-primary-50: "#C98899"
+      ha-color-primary-60: "#D99CAC"
+      ha-color-primary-70: "#E2B1BE"
+      ha-color-primary-80: "#EDCBD4"
+      ha-color-primary-90: "#F3DCE2"
+      ha-color-primary-95: "#F9ECF0"
       ha-color-neutral-05: "#1C0C1C"
       ha-color-neutral-10: "#3A2139"
       ha-color-neutral-20: "#492F48"
@@ -1150,13 +1150,13 @@ Sabino:
       shadow-color: "rgba(12, 4, 12, 0.52)"
       scrollbar-thumb-color: var(--sand-400)
       clear-background-color: var(--primary-background-color)
-      rgb-primary-color: "240, 142, 180"
-      rgb-accent-color: "240, 142, 180"
+      rgb-primary-color: "217, 156, 172"
+      rgb-accent-color: "217, 156, 172"
       rgb-primary-text-color: "241, 234, 219"
       rgb-secondary-text-color: "179, 161, 177"
       rgb-text-primary-color: "28, 12, 28"
       rgb-card-background-color: "46, 24, 46"
-      rgb-warning-color: "237, 163, 108"
+      rgb-warning-color: "229, 190, 119"
       rgb-error-color: "232, 128, 100"
       rgb-success-color: "142, 195, 159"
       rgb-info-color: "152, 185, 235"
@@ -1217,7 +1217,7 @@ Sabino:
       light-green-color: "#BFE3C8"
       lime-color: "#C9D68C"
       yellow-color: "#F2D9A6"
-      amber-color: "#E5BE77"
+      amber-color: "#EFAE7C"
       orange-color: "#EDA36C"
       deep-orange-color: "#D77257"
       brown-color: "#C08F3D"
@@ -1243,7 +1243,7 @@ Sabino:
       color-14: "#BFE3C8"
       color-15: "#F4B8A4"
       color-16: "#D77257"
-      color-17: "#F08EB4"
+      color-17: "#D99CAC"
       color-18: "#D0EEED"
       color-19: "#78AD8A"
       color-20: "#EFD9AE"
@@ -1267,7 +1267,7 @@ Sabino:
       color-38: "#BFE3C8"
       color-39: "#F4B8A4"
       color-40: "#D77257"
-      color-41: "#F08EB4"
+      color-41: "#D99CAC"
       color-42: "#D0EEED"
       color-43: "#78AD8A"
       color-44: "#EFD9AE"
@@ -1435,7 +1435,7 @@ Sabino:
       codemirror-property: "#F2D9A6"
       codemirror-qualifier: "#E88064"
       codemirror-type: "#B5E3E2"
-      weather-icon-sun-color: "#F2D9A6"
+      weather-icon-sun-color: "#EFAE7C"
       weather-icon-moon-color: "#F2D9A6"
       weather-icon-cloud-back-color: "#B3A1B1"
       weather-icon-cloud-front-color: "#D5C9D4"

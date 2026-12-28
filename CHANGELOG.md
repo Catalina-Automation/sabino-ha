@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.1.0
+
+Sabino Night gets a softer accent and a warmer glow. Sabino Day is unchanged, and so are
+the fonts, so updating in HACS is all you need to do.
+
+### What changed at night
+
+- **Cactus bloom is a dusty rose.** Buttons, sliders and links go from a bright pink,
+  `#F08EB4`, to `#D99CAC`.
+- **Lights and switches that are on glow canyon light**, a soft peach, `#EFAE7C`. They
+  were gold.
+- **Gold only means a warning now.** At night, a lamp that was on used to be the same gold
+  as a warning.
+- **Warning buttons are gold too.** Their light background was still orange.
+
+If your own styles use `--brand`, `--pear-*`, `--on-glow` or `--amber-color`, they follow.
+
 ## 2.0.0
 
 **Your dashboards will look different after this update.** Sabino has new colors and new
