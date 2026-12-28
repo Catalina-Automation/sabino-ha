@@ -745,8 +745,8 @@ Sabino:
 
     dark:
       # Same token/alias/mapping names as light; only the values below differ.
-      # Sabino Night palette (canyon plum surfaces, sand text, cactus bloom brand),
-      # with shadows tinted plum-black #0C040C.
+      # Sabino Night palette (canyon twilight surfaces, sand text, cactus bloom brand),
+      # with shadows tinted purple-black #0C040C.
       pear-50: "#1D0F1A"
       pear-100: "#472335"
       pear-200: "#5D2E44"
