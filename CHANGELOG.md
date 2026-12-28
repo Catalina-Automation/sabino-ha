@@ -55,7 +55,7 @@ Sabino Day keeps its cream paper, dark ink and green. Lights that are on still g
   fonts file is also smaller.
 - **It looks more like the Sonoran Desert:** prickly pear, turquoise and a canyon at dusk.
 
-### If you use Sabino's colors in your own cards
+### If you use Sabino's colors or fonts in your own cards
 
 - `--brand`, `--ok`, `--warn`, `--alert` and the other names all still work.
 - `--clay-50` to `--clay-700`, `--text-on-clay` and `--tint-clay` still work, but are now
@@ -64,6 +64,9 @@ Sabino Day keeps its cream paper, dark ink and green. Lights that are on still g
 - **If you used a clay color to mean a problem or heat, switch it to `--alert`.**
 - Colors you typed in as hex codes won't change. Look for old greens such as `#1F3328` in
   cards made for Night.
+- **If a header still shows a serif**, its card has the old font typed in. Replace
+  `'Newsreader'` with `var(--font-display)` so it follows the theme. For
+  `'Hanken Grotesk'`, use `var(--font-ui)`.
 
 ### Prefer the old look?
 
