@@ -150,7 +150,7 @@ the screenshots is a Markdown card styled with card-mod to use the heading font.
   [SIL Open Font License](fonts/licenses/); other alphabets use your system's fonts.
   More in [`fonts/`](fonts/README.md).
 - **[card-mod](https://github.com/thomasloven/lovelace-card-mod)** is optional. With
-  it, a few older Home Assistant text styles pick up the Sabino fonts as well.
+  it, the sidebar is set in Funnel Sans too. Without it, the sidebar stays in Roboto.
 - **[Bubble Card](https://github.com/Clooos/Bubble-Card)** is optional. If you use it,
   it picks up the theme on its own.
 

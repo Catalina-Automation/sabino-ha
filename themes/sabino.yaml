@@ -12,6 +12,12 @@
 # inside card-mod's shadow root, where Chromium ignores @font-face and @import.
 Sabino:
   card-mod-theme: Sabino
+  # Home Assistant sets Roboto on the page and the sidebar inherits it. card-mod only reads
+  # this from the top level of a theme, not from modes.
+  card-mod-sidebar: &sabino-sidebar |
+    :host {
+      font-family: var(--font-ui);
+    }
   # The heading font is the only thing Sabino Serif (end of file) changes.
   font-display: "'Funnel Display', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
   modes: &sabino-modes
@@ -732,18 +738,6 @@ Sabino:
       bubble-sub-button-dark-text-color: var(--ink-900)
       bubble-sub-button-light-text-color: var(--pear-50)
 
-      # ---- Legacy paper-font overrides ----
-      card-mod-root: |
-        :host {
-          --paper-font-common-base: 400 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-body1: 400 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-button: 500 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-caption: 400 12px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-headline: 600 28px var(--font-display) !important;
-          --paper-font-subhead: 600 22px var(--font-display) !important;
-          --paper-font-title: 600 18px var(--font-display) !important;
-        }
-
     dark:
       # Same token/alias/mapping names as light; only the values below differ.
       # Sabino Night palette (canyon twilight surfaces, sand text, cactus bloom brand),
@@ -1459,20 +1453,10 @@ Sabino:
       bubble-sub-button-dark-text-color: var(--pear-50)
       bubble-sub-button-light-text-color: var(--ink-900)
 
-      card-mod-root: |
-        :host {
-          --paper-font-common-base: 400 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-body1: 400 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-button: 500 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-caption: 400 12px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-headline: 600 28px var(--font-display) !important;
-          --paper-font-subhead: 600 22px var(--font-display) !important;
-          --paper-font-title: 600 18px var(--font-display) !important;
-        }
-
 # Sabino with Newsreader headings, the serif Sabino used before 2.0. Everything else is
 # shared with Sabino above. Newsreader comes from fonts/sabino-serif.js (see README).
 Sabino Serif:
   card-mod-theme: Sabino Serif
+  card-mod-sidebar: *sabino-sidebar
   font-display: "'Newsreader', Georgia, 'Times New Roman', serif"
   modes: *sabino-modes
