@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.1
+
+New screenshots that show the 2.1 colors. The theme is the same as in 2.1.0, so there is
+nothing to do after updating.
+
 ## 2.1.0
 
 Sabino Night gets a softer accent and a warmer glow, and Sabino Day gets a truer turquoise.
