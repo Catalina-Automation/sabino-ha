@@ -7,8 +7,8 @@
 # styles (var(--brand), var(--sand-200), ...) keep working. clay-* names from 1.x
 # are aliases of pear-*.
 # Sonora additions (gold-*, on-glow-ink, ok-ink, agave-ink, tint-*, knob, logo-*) follow the semantic aliases in each mode.
-# Fonts are Funnel Display / Geist / JetBrains Mono. The theme names them but does not load
-# them (Hanken Grotesk is the fallback for anyone still on the 1.x fonts module): add fonts/sabino-fonts.js as a dashboard resource (see README). A theme can only carry CSS
+# Fonts are Funnel Display / Funnel Sans / JetBrains Mono. The theme names them but does not load
+# them (Geist and Hanken Grotesk are the fallbacks for anyone still on the 2.0 or 1.x fonts module): add fonts/sabino-fonts.js as a dashboard resource (see README). A theme can only carry CSS
 # inside card-mod's shadow root, where Chromium ignores @font-face and @import.
 Sabino:
   card-mod-theme: Sabino
@@ -88,7 +88,7 @@ Sabino:
       dur-fast: "140ms"
       dur-base: "240ms"
       dur-slow: "420ms"
-      font-ui: "'Geist', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
+      font-ui: "'Funnel Sans', 'Geist', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
       font-mono: "'JetBrains Mono', ui-monospace, monospace"
 
       # ---- Semantic aliases (design-system names) ----
@@ -735,10 +735,10 @@ Sabino:
       # ---- Legacy paper-font overrides ----
       card-mod-root: |
         :host {
-          --paper-font-common-base: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-body1: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-button: 500 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-caption: 400 12px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-common-base: 400 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-body1: 400 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-button: 500 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-caption: 400 12px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
           --paper-font-headline: 600 28px var(--font-display) !important;
           --paper-font-subhead: 600 22px var(--font-display) !important;
           --paper-font-title: 600 18px var(--font-display) !important;
@@ -818,7 +818,7 @@ Sabino:
       dur-fast: "140ms"
       dur-base: "240ms"
       dur-slow: "420ms"
-      font-ui: "'Geist', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
+      font-ui: "'Funnel Sans', 'Geist', 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif"
       font-mono: "'JetBrains Mono', ui-monospace, monospace"
 
       surface-app: var(--sand-100)
@@ -1461,10 +1461,10 @@ Sabino:
 
       card-mod-root: |
         :host {
-          --paper-font-common-base: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-body1: 400 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-button: 500 14px 'Geist', 'Hanken Grotesk', sans-serif !important;
-          --paper-font-caption: 400 12px 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-common-base: 400 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-body1: 400 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-button: 500 14px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
+          --paper-font-caption: 400 12px 'Funnel Sans', 'Geist', 'Hanken Grotesk', sans-serif !important;
           --paper-font-headline: 600 28px var(--font-display) !important;
           --paper-font-subhead: 600 22px var(--font-display) !important;
           --paper-font-title: 600 18px var(--font-display) !important;
