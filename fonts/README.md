@@ -28,5 +28,6 @@ download. It also re-checks the fonts when the app comes back to the foreground.
 - `licenses/`: the SIL Open Font License for each family. The fonts are free to use
   and redistribute under it.
 - `build.py`: writes both modules from the font files. Bump `VERSION` first.
-- `sabino-fonts.js`, `sabino-serif.js`: the built modules. Don't attach them to GitHub releases: HACS installs a
-  release's attached files instead of the theme, and Sabino disappears.
+- `sabino-fonts.js`, `sabino-serif.js`: the built modules. Don't attach them to GitHub releases.
+  The Marketplace ignores attached files, but on Home Assistant versions before 2026.11, HACS
+  installs them instead of the theme, and Sabino disappears.
