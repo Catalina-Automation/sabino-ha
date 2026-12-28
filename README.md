@@ -63,7 +63,10 @@ To use the serif one, see [Sabino Serif](#sabino-serif).
 2. In **Settings › Dashboards › ⋮ › Resources**, change the end of its URL to `?v=2.0.0`.
 3. Reload the page.
 
-Until you do, text stays in Hanken Grotesk, the 1.x interface font. To keep the serif
+If a header still shows a serif after that, its card has the old font typed in: replace
+`'Newsreader'` with `var(--font-display)` in that card.
+
+Until you update the fonts, text stays in Hanken Grotesk, the 1.x interface font. To keep the serif
 headings, choose [Sabino Serif](#sabino-serif). What changed and why, and how to stay on the old look, is in the [changelog](CHANGELOG.md).
 
 ## Install
