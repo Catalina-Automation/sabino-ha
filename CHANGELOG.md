@@ -2,8 +2,8 @@
 
 ## 2.1.0
 
-Sabino Night gets a softer accent and a warmer glow. Sabino Day is unchanged, and so are
-the fonts, so updating in HACS is all you need to do.
+Sabino Night gets a softer accent and a warmer glow, and Sabino Day gets a truer turquoise.
+The fonts are the same, so updating in HACS is all you need to do.
 
 ### What changed at night
 
@@ -15,7 +15,13 @@ the fonts, so updating in HACS is all you need to do.
   as a warning.
 - **Warning buttons are gold too.** Their light background was still orange.
 
-If your own styles use `--brand`, `--pear-*`, `--on-glow` or `--amber-color`, they follow.
+### What changed by day
+
+- **Turquoise is lighter.** Water, fans, cooling and charts go from a dark teal, `#02646D`, to
+  `#2A9A98`. Text and code use a slightly deeper one, `#107C80`, so they stay easy to read.
+
+If your own styles use `--brand`, `--pear-*`, `--on-glow`, `--amber-color` or `--agave-*`, they
+follow. For turquoise text, use the new `--agave-ink`.
 
 ## 2.0.0
 
