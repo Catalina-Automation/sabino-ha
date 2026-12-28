@@ -14,7 +14,7 @@ import base64
 import pathlib
 
 HERE = pathlib.Path(__file__).parent
-VERSION = "2.0.0"
+VERSION = "2.2.0"
 
 # Same latin range Google Fonts serves; other scripts fall back to system fonts.
 UNICODE_RANGE = (
@@ -25,14 +25,13 @@ UNICODE_RANGE = (
 # module: (fonts it registers, copyright lines, [(file, family, style, weights)])
 BUNDLES = {
     "sabino-fonts": (
-        "Funnel Display, Geist and JetBrains Mono",
+        "Funnel Display, Funnel Sans and JetBrains Mono",
         [
             "Copyright 2024 The Funnel Project Authors (https://github.com/Dicotype/Funnel)",
-            "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
             "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)",
         ],
         [
-            ("geist-latin-400-700.woff2", "Geist", "normal", ["400", "500", "600", "700"]),
+            ("funnel-sans-latin-400-700.woff2", "Funnel Sans", "normal", ["400", "500", "600", "700"]),
             ("funnel-display-latin-400-700.woff2", "Funnel Display", "normal", ["400", "500", "600", "700"]),
             ("jetbrains-mono-latin-400-500.woff2", "JetBrains Mono", "normal", ["400", "500"]),
         ],

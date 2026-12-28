@@ -1,7 +1,7 @@
 # Sabino fonts
 
 `sabino-fonts.js` is a Lovelace module that loads the Sabino theme's fonts for the
-whole page with no network: Funnel Display 400–700, Geist 400–700 and JetBrains
+whole page with no network: Funnel Display 400–700, Funnel Sans 400–700 and JetBrains
 Mono 400–500. Installing it is covered in the main
 [README](../README.md#4-add-the-fonts).
 

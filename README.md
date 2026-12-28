@@ -31,7 +31,7 @@ Everything you can press is prickly pear by day and cactus bloom by night.
 | **Day and Night** | One theme with light and dark modes. Set Home Assistant to Auto and it follows your device. |
 | **Every color** | Overrides every color variable Home Assistant's frontend defines, as of 2026.10, so no stock color shows through. |
 | **State colors** | Gauges, tiles, badges, alerts, and climate modes draw from the palette instead of Home Assistant's defaults. |
-| **Typography** | Funnel Display for headings, Geist for interface text, JetBrains Mono for times and code. Prefer serif headings? Choose [Sabino Serif](#sabino-serif). |
+| **Typography** | Funnel Display for headings, Funnel Sans for interface text, JetBrains Mono for times and code. Prefer serif headings? Choose [Sabino Serif](#sabino-serif). |
 | **Bubble Card** | Radii, surfaces, shadows, accent, and climate colors cascade to every Bubble Card with no extra setup. |
 | **Design tokens** | The raw palette (`--pear-500`, `--sage-500`, `--sand-200`, …) and aliases such as `--brand` are CSS variables your own cards can use. |
 
@@ -54,19 +54,19 @@ Both themes come in the one download. Here they are side by side:
 
 To use the serif one, see [Sabino Serif](#sabino-serif).
 
-## Updating from 1.x
+## Updating from an older version
 
-2.0 changes the colors and the fonts, and HACS only updates the colors. After updating:
+2.0 and 2.2 change the fonts, and HACS only updates the theme. After updating:
 
 1. Replace `/config/www/sabino-fonts.js` with the
    [new one](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-fonts.js).
-2. In **Settings › Dashboards › ⋮ › Resources**, change the end of its URL to `?v=2.0.0`.
+2. In **Settings › Dashboards › ⋮ › Resources**, change the end of its URL to `?v=2.2.0`.
 3. Reload the page.
 
-If a header still shows a serif after that, its card has the old font typed in: replace
+Coming from 1.x: if a header still shows a serif after that, its card has the old font typed in: replace
 `'Newsreader'` with `var(--font-display)` in that card.
 
-Until you update the fonts, text stays in Hanken Grotesk, the 1.x interface font. To keep the serif
+Until you update the fonts, text stays in the font you have now. To keep the serif
 headings, choose [Sabino Serif](#sabino-serif). What changed and why, and how to stay on the old look, is in the [changelog](CHANGELOG.md).
 
 ## Install
@@ -118,7 +118,7 @@ default font.
 1. Download [`sabino-fonts.js`](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-fonts.js)
    and put it in your config's `www/` folder, so it's at `/config/www/sabino-fonts.js`.
 2. **Settings › Dashboards › ⋮ › Resources › Add resource.** Enter the URL
-   `/local/sabino-fonts.js?v=2.0.0` and choose **JavaScript module**.
+   `/local/sabino-fonts.js?v=2.2.0` and choose **JavaScript module**.
 3. Reload the page. On the phone app, pull to refresh once.
 
 When a release updates the fonts, replace the file and change `?v=` to the new
@@ -131,7 +131,7 @@ Newsreader, the serif Sabino used before 2.0. To use it:
 
 1. Add the fonts as above, then do the same for
    [`sabino-serif.js`](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-serif.js), with the URL
-   `/local/sabino-serif.js?v=2.0.0`. Without it, headings use Georgia or your
+   `/local/sabino-serif.js?v=2.2.0`. Without it, headings use Georgia or your
    device's own serif.
 2. In your **Profile**, set **Theme** to **Sabino Serif**.
 
@@ -139,13 +139,13 @@ See the two [side by side](#screenshots).
 
 The heading font covers card titles, Home Assistant's own page headings, and any card of
 yours that uses `var(--font-display)`. Home Assistant doesn't let a theme change the font
-of section headings or Markdown cards, so those stay in Geist in both themes. The greeting in
+of section headings or Markdown cards, so those stay in Funnel Sans in both themes. The greeting in
 the screenshots is a Markdown card styled with card-mod to use the heading font.
 
 ## Fonts and cards
 
 - **Fonts** come from `sabino-fonts.js` ([step 4](#4-add-the-fonts)): Funnel
-  Display, Geist and JetBrains Mono, embedded so they load offline and show up
+  Display, Funnel Sans and JetBrains Mono, embedded so they load offline and show up
   reliably when the phone app opens. They're latin subsets under the
   [SIL Open Font License](fonts/licenses/); other alphabets use your system's fonts.
   More in [`fonts/`](fonts/README.md).

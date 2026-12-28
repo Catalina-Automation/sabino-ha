@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.2.0
+
+Interface text is now set in Funnel Sans, the companion to the Funnel Display headings. It was
+Geist. The colors are the same.
+
+### Do this after updating
+
+HACS updates the theme but not the fonts. If you added `sabino-fonts.js`:
+
+1. Replace `/config/www/sabino-fonts.js` with the
+   [new one](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-fonts.js).
+2. In **Settings › Dashboards › ⋮ › Resources**, change the end of its URL to `?v=2.2.0`.
+3. Reload the page. On the phone app, pull to refresh once.
+
+Skip this and everything still works: text stays in Geist. `sabino-serif.js` has the same font as
+before, so there's no need to replace it.
+
+If a card of yours names `'Geist'`, change it to `var(--font-ui)` so it follows the theme.
+
 ## 2.1.1
 
 New screenshots that show the 2.1 colors. The theme is the same as in 2.1.0, so there is
