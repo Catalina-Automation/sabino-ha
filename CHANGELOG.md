@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.2.2
+
+The docs now cover the Home Assistant Marketplace, which replaced HACS in Home Assistant 2026.11.
+The theme and fonts are the same as in 2.2.1, so there is nothing to do after updating.
+
+- Install steps for **Settings › Marketplace**, with a new button that opens Sabino there. On
+  versions before 2026.11, the button opens Sabino in HACS.
+- Shorter steps for loading the theme: the Marketplace does it by itself, and newer Home Assistant
+  configs are already set up for it.
+
 ## 2.2.1
 
 - The sidebar is now set in Funnel Sans, like the rest of the interface. It was Roboto. This
