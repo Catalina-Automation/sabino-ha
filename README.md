@@ -5,7 +5,7 @@
 **A Sonoran theme for Home Assistant**, by [Catalina Automation](https://usecatalina.ai).
 Sabino Day in canyon sand, Sabino Night in canyon twilight, switching with your device.
 
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5?style=flat-square)](https://hacs.xyz/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-18BCF2?style=flat-square)](https://www.home-assistant.io/integrations/marketplace/)
 [![Release](https://img.shields.io/github/v/release/Catalina-Automation/sabino-ha?style=flat-square&label=release)](https://github.com/Catalina-Automation/sabino-ha/releases)
 [![Stars](https://img.shields.io/github/stars/Catalina-Automation/sabino-ha?style=flat-square)](https://github.com/Catalina-Automation/sabino-ha/stargazers)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2026.10-18BCF2?style=flat-square)](https://www.home-assistant.io/)
@@ -48,7 +48,7 @@ Everything you can press is prickly pear by day and cactus bloom by night.
   </tr>
 </table>
 
-Both themes come in the one download. Here they are side by side:
+Both themes are installed together. Here they are side by side:
 
 <img src="https://raw.githubusercontent.com/Catalina-Automation/sabino-ha/main/images/headings.webp" alt="Sabino with Funnel Display headings, left, and Sabino Serif with Newsreader headings, right, by day and by night" width="100%">
 
@@ -56,7 +56,8 @@ To use the serif one, see [Sabino Serif](#sabino-serif).
 
 ## Updating from an older version
 
-2.0 and 2.2 change the fonts, and HACS only updates the theme. After updating:
+2.0 and 2.2 change the fonts, and the Marketplace only updates the theme, not the fonts.
+After updating:
 
 1. Replace `/config/www/sabino-fonts.js` with the
    [new one](https://github.com/Catalina-Automation/sabino-ha/raw/main/fonts/sabino-fonts.js).
@@ -71,25 +72,28 @@ headings, choose [Sabino Serif](#sabino-serif). What changed and why, and how to
 
 ## Install
 
-### 1. Download with HACS
+### 1. Install from the Marketplace
 
-[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Catalina-Automation&repository=sabino-ha&category=theme)
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Catalina-Automation&repository=sabino-ha&category=theme)
 
-Or open **HACS** in Home Assistant, search for **Sabino**, open it and choose
-**Download**. Sabino is in HACS's default list, so there's no repository to add.
+Or open **Settings › Marketplace** in Home Assistant, search for **Sabino**, open it and
+choose **Install**. Sabino is in the default catalog, so there's no repository to add.
+
+On a version before 2026.11, the same button opens Sabino in HACS.
 
 <details>
-<summary>Manual download (without HACS)</summary>
+<summary>Manual install</summary>
 
 Copy [`themes/sabino.yaml`](themes/sabino.yaml) into the `themes/` folder of your
-Home Assistant config.
+Home Assistant config, then run the `frontend.reload_themes` action.
 
 </details>
 
 ### 2. Load themes
 
-Home Assistant only reads the `themes/` folder if `configuration.yaml` says so. If
-yours doesn't already, add this and restart:
+The Marketplace loads the theme by itself, as long as `configuration.yaml` has the lines
+below. Newer configs already include them, so you can usually skip this step. If yours
+doesn't have them, add them and restart:
 
 ```yaml
 frontend:
@@ -97,9 +101,6 @@ frontend:
 ```
 
 > 💡 Already have a `frontend:` section? Add `themes:` to it instead of adding a second one.
-
-Otherwise, run the `frontend.reload_themes` action to pick up the new theme without
-restarting.
 
 ### 3. Choose Sabino
 
@@ -126,7 +127,7 @@ version, so browsers don't keep the old copy.
 
 #### Sabino Serif
 
-The download includes a second theme, **Sabino Serif**: the same colors, with headings in
+Sabino comes with a second theme, **Sabino Serif**: the same colors, with headings in
 Newsreader, the serif Sabino used before 2.0. To use it:
 
 1. Add the fonts as above, then do the same for
